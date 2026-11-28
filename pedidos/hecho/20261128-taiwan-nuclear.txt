@@ -1,4 +1,0 @@
-buscar: Maanshan Nuclear Power Plant
-buscar: Kuosheng Nuclear Power Plant
-buscar: Chinshan Nuclear Power Plant
-buscar: Taipei 101 skyline
