@@ -1,0 +1,6 @@
+buscar: Yasen-class submarine
+buscar: Severodvinsk submarine K-560
+buscar: Kazan submarine K-561
+buscar: Sevmash shipyard Severodvinsk
+buscar: Perm submarine Yasen-M
+buscar: Vladimir Putin Navy Day
