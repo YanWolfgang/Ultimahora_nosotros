@@ -1,5 +1,0 @@
-buscar: Nevado de Toluca snow
-buscar: Nevado de Toluca nieve
-buscar: Ajusco snow
-buscar: La Marquesa Estado de México
-buscar: Cerro Jocotitlán
