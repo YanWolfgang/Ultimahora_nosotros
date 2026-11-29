@@ -1,0 +1,4 @@
+buscar: Los Angeles International Airport terminal
+buscar: LAX Theme Building
+buscar: Manhattan Beach Pier
+buscar: Los Angeles International Airport aerial
