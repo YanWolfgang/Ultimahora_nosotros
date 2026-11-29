@@ -1,5 +1,0 @@
-buscar: Estadio Centenario Montevideo
-buscar: Allianz Parque Palmeiras
-buscar: Copa Libertadores trophy
-buscar: Palmeiras torcida
-buscar: Estadio Nemesio Diez Toluca
