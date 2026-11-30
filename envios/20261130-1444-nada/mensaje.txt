@@ -1,0 +1,12 @@
+⚪ Sin noticia (vuelta 14:44 h): no se publicó nada.
+
+Portadas: no se pudo leer ninguna (Infobae México y América, Milenio, El Financiero, Expansión, AP, Reuters). La lectura de páginas (WebFetch) quedó bloqueada en esta vuelta porque pedía un permiso que nadie respondió; solo funcionó la búsqueda web, que da titulares pero no el texto de las notas. Sin poder leer las notas no se puede checar cada cifra y nombre, así que no se publica.
+
+Lo más fuerte que se descartó:
+1. Consulta docente: 90.45 % de los maestros vota por eliminar la USICAMM y Sheinbaum alista reforma (Milenio y otros). Candidata, pero no pude verificar las cifras: unos medios dicen 724 mil participantes y otros casi 800 mil.
+2. Sismo de 6.8 en Chiapas: ya publicado hoy (08:08).
+3. Pedro Sánchez dimite como líder del PSOE: ya publicado hoy (09:00).
+4. Netanyahu presiona a Trump por nueva ofensiva contra Irán: ya salió hoy en la parrilla y es tema de guerra.
+5. Frente frío 9 con heladas de -5 a 0 grados: clima de rutina, no pasa el filtro de WhatsApp.
+
+Piezas de hoy: 4 de 6.
