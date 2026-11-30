@@ -1,0 +1,5 @@
+buscar: Tonalá Chiapas
+buscar: Servicio Sismológico Nacional
+buscar: Ángel de la Independencia Ciudad de México
+buscar: Zócalo Ciudad de México
+buscar: sismógrafo seismograph
