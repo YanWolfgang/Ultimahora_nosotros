@@ -1,4 +1,0 @@
-buscar: National Hurricane Center building Miami
-buscar: NOAA WP-3D Orion hurricane hunter
-buscar: Atlantic Ocean satellite view GOES clear
-File:NOAA WP-3D Orion N42RF.jpg
