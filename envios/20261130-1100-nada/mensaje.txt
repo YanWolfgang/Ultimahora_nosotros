@@ -1,0 +1,14 @@
+⚪ Sin noticia (vuelta 11:00 h): no se publicó nada.
+
+Portadas revisadas: agenda EFE en Infobae América, El Financiero, Informador, Excélsior (mañanera), MercoPress, Just Security, Havana Times y Google Noticias MX, más búsqueda web. No se pudieron leer: El Universal (bloqueado), UnoTV, Heraldo de México, US News y AP/Reuters directos.
+
+Lo más fuerte que apareció y por qué no va:
+1. Pemex hace paro total preventivo en la refinería de Salina Cruz tras el sismo 6.8: derivado del sismo ya publicado; Pemex dice que no hay daños y la información aún cambia (hay versiones contradictorias sobre daños y no hay dato de reanudación).
+2. Aranceles de Trump de hasta 40% a 14 socios (México fuera): se anunció el miércoles 25, ya pasa de 48 h.
+3. Juicio a Duterte en la CPI y sentencia de Sarkozy en París: personas acusadas, tema vedado.
+4. Aterriza la Shenzhou-23 con el primer astronauta paquistaní: poco llamativa para el público.
+5. YPF, ENI y XRG firman Argentina LNG por 51 mil millones de dólares: económica, poco compartible.
+6. Muerte de Mike Love (Beach Boys): muerte, tema vedado.
+
+Piezas de hoy: 2 de 6 (sismo Chiapas, renuncia de Sánchez).
+Limpieza: borré del repo el aviso de la vuelta 09:50 (ya enviado).
