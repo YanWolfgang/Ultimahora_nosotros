@@ -1,0 +1,13 @@
+⚪ Sin noticia (vuelta 09:50 h): no se publicó nada.
+
+Portadas: no se pudo leer ninguna (Infobae México y América, Milenio, El Financiero, Expansión, Reuters, AP). La lectura de páginas quedó bloqueada en esta vuelta (permiso sin responder y red del espacio cerrada a los medios). Solo vi titulares por búsqueda web, sin texto para verificar cifras con dos medios, así que no se publica nada.
+
+Lo más fuerte que apareció en titulares y por qué no va:
+1. Réplica de sismo 4.0 en Arriaga, Chiapas: menor; el sismo de 6.8 ya salió a las 08:08.
+2. Caravana del EZLN y marchas en CDMX: ya está en Asana (P1_EZLN).
+3. Frente frío 9 y heladas de -5 a 0 grados: aviso rutinario del clima, no pasa el filtro de WhatsApp.
+4. Sheinbaum respeta el resultado electoral en España: derivado de lo ya publicado (PP gana, Sánchez renuncia).
+5. El primer ministro de Pakistán visitará a Putin esta semana: poco llamativa.
+
+Piezas de hoy: 2 de 6 (sismo Chiapas, renuncia de Sánchez).
+Limpieza: borré del repo la pieza de Sánchez, ya publicada en IG y FB.
