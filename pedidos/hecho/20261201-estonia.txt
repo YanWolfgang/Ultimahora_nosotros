@@ -1,4 +1,0 @@
-buscar: Luhamaa border crossing
-buscar: Narva Ivangorod fortress border
-buscar: Narva Friendship Bridge
-buscar: Estonia Russia border
