@@ -1,5 +1,0 @@
-buscar: Ciudad Deportiva Magdalena Mixiuhca
-buscar: Palacio del Ayuntamiento Ciudad de México
-buscar: Clara Brugada
-buscar: Paseo de la Reforma traffic cars
-buscar: Periférico Ciudad de México tráfico
