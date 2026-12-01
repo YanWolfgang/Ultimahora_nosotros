@@ -1,5 +1,0 @@
-buscar: COMPAS Aguascalientes plant
-buscar: Nissan Aguascalientes
-buscar: VinFast VF 8
-buscar: VinFast factory
-buscar: Aguascalientes ciudad panoramica
