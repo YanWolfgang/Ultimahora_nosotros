@@ -4,3 +4,4 @@ buscar: Bad Bunny 2025
 buscar: Spotify headquarters Stockholm
 buscar: Joe Keery
 buscar: Spotify app smartphone
+buscar: Spotify logo
