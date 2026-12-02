@@ -1,0 +1,5 @@
+buscar: Dodger Stadium
+buscar: Yankee Stadium interior
+buscar: Rob Manfred
+buscar: baseball stadium empty seats
+buscar: Wrigley Field
