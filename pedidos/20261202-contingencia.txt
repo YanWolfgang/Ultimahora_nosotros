@@ -1,0 +1,5 @@
+buscar: Mexico City smog air pollution
+buscar: Mexico City skyline haze
+buscar: Periférico Mexico City traffic
+buscar: Hoy No Circula Mexico City
+buscar: Ciudad de México contaminación
