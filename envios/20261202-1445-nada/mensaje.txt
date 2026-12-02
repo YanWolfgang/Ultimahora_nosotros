@@ -1,0 +1,14 @@
+⚪ Sin noticia (vuelta 14:45 h): no se publicó nada.
+
+Portadas: en esta vuelta no se pudo abrir ninguna página directo (Infobae México y América, Milenio, El Financiero, Expansión, Reuters y AP fallaron por permisos de lectura). Revisé titulares por búsqueda web, pero sin leer las notas completas no se puede verificar cada cifra, así que no se publicó nada.
+
+Descartadas:
+- Minas en Ormuz: Irán dice que tres petroleros más se incendiaron; el Brent cerca de 96 dólares. Conflicto armado y versión de una sola parte (ya fue como PARA REVISAR ayer).
+- James Gunn y Peter Safran dejan DC Studios: el anuncio es de noviembre; hoy solo es su último día.
+- Seguros de gastos médicos: Sheinbaum respalda regularlos por alzas en las pólizas. Llamativa, pero sin detalles verificables desde aquí.
+- Toma del INE (Milenio en vivo): tema político-electoral.
+- Alertas en celulares por huracanes: ya publicada hoy (ÚLTIMA_TU CELULAR SONARÁ POR HURACANES).
+- Peso, la moneda que más gana hoy: no pasa el filtro de WhatsApp.
+
+Hoy van 4 ÚLTIMA de 6 (Asana: paro MLB, alfombras de flores, alertas celulares, Bad Bunny).
+Limpieza: se borró del repo la carpeta de Bad Bunny (ya publicada en IG y FB).
