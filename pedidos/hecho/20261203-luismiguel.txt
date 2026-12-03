@@ -1,3 +1,0 @@
-buscar: Luis Miguel singer
-buscar: Luis Miguel concierto
-buscar: Luis Miguel 2023 tour
