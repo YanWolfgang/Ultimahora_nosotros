@@ -1,0 +1,4 @@
+buscar: coffee plantation Chiapas
+buscar: coffee cherries Mexico
+buscar: Nestlé building Mexico
+buscar: coffee beans drying Chiapas
