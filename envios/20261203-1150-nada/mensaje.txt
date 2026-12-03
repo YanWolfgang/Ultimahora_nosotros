@@ -1,0 +1,15 @@
+⚪ Sin noticia (vuelta 11:50 h): no se publicó nada.
+
+Portadas: no se pudo leer ninguna (Infobae México y América, Milenio, El Financiero, Expansión, AP en español, Reuters). La herramienta para abrir páginas quedó bloqueada por permisos sin respuesta, así que solo vi titulares de búsqueda, sin texto para verificar cifras, nombres ni horas.
+
+Lo más fuerte que vi y por qué no salió:
+1. Luis Miguel estrena canción hoy y prepara gira 2027: ya te la mandé como «para revisar» a las 08:40; sigo sin poder leer las notas para confirmar nombre de la canción y hora.
+2. Contingencia ambiental y doble Hoy No Circula en CDMX y Edomex (Milenio, Telediario): solo titulares; sin texto no confirmo si sigue activa ni qué hologramas aplican. Además roza «salud con riesgo».
+3. Israel protesta ante el embajador de México por amenazas a su personal: ya está programada hoy a las 12:00 en Metricool.
+4. Francia con 5.6 millones de personas en pobreza: ya está programada hoy a las 14:00.
+5. Economía informal crece 4.8 % anual (Milenio, Inegi): no pasa el filtro de WhatsApp.
+6. Jueza en España investiga a la viceministra de Seguridad por la entrada masiva en Ceuta (Infobae, EFE): poco llamativa para nuestro público y un solo grupo.
+
+Piezas de este monitoreo hoy: 1 de 6 (2 °C en noviembre, ya publicada; carpetas limpiadas).
+
+Nota: si la herramienta de páginas sigue bloqueada, las próximas vueltas tampoco podrán verificar. Conviene revisar los permisos de WebFetch de la tarea programada.
