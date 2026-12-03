@@ -1,0 +1,4 @@
+buscar: payment terminal credit card
+buscar: point of sale card terminal
+buscar: Banco de México edificio
+buscar: contactless card payment
