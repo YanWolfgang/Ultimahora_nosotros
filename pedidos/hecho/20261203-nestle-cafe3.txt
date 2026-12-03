@@ -1,4 +1,0 @@
-buscar: coffee cherries ripe red
-buscar: coffee harvest Veracruz
-buscar: café Chiapas cosecha
-buscar: coffee plantation Mexico
