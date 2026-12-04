@@ -1,4 +1,0 @@
-buscar: Capitolio Havana aerial
-buscar: El Capitolio La Habana
-buscar: Havana skyline Malecon
-buscar: Miguel Díaz-Canel
