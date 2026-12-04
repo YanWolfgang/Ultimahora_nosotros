@@ -1,4 +1,0 @@
-buscar: bitcoin coin
-buscar: National Security Agency headquarters Fort Meade
-buscar: Korea Exchange building Seoul
-buscar: server room data center
