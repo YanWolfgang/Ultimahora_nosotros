@@ -1,0 +1,5 @@
+buscar: El Niño sea surface temperature anomaly
+buscar: Pacific Ocean storm waves
+buscar: drought cracked soil
+buscar: flood Peru river overflow
+buscar: World Meteorological Organization Geneva
