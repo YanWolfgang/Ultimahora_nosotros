@@ -1,0 +1,4 @@
+buscar: Paseo de la Reforma skyline Mexico City
+buscar: Bolsa Mexicana de Valores building
+buscar: Torre Reforma Torre BBVA Mexico
+buscar: UBS headquarters Zurich Paradeplatz
