@@ -1,6 +1,0 @@
-buscar: Christopher Nolan
-buscar: Matt Damon
-buscar: Critics Choice Awards
-buscar: Barker Hangar Santa Monica
-buscar: Anne Hathaway
-buscar: Robert Pattinson
