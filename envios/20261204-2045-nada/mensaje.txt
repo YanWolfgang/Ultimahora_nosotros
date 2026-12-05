@@ -1,0 +1,15 @@
+⚪ Sin noticia (vuelta 20:38 h): no se publicó nada.
+
+Portadas: otra vez no pude abrir Infobae México y América, Milenio, El Financiero, Expansión, AP ni Reuters (el permiso para leer esas páginas quedó sin respuesta). Revisé por búsqueda web y leí resúmenes del día (UnoTV, Democracy Now, The Boston Report, Times of Israel, elDiario.es).
+
+Descartadas:
+- Noviembre, primer mes con más de 2 °C de calentamiento (Copernicus): se publicó desde el 1 de diciembre (Infobae), ya pasó la ventana de última hora.
+- Disturbios en Papúa, Indonesia, con al menos 62 muertos: tema vedado (muertes y violencia).
+- EE. UU. perdió 6,000 empleos en noviembre: poco compartible.
+- Anthropic entra al Nasdaq-100 el 21 de diciembre: nota de mercados, poco llamativa.
+- Detenciones de alcaldes en el Edomex por extorsión (Operación Enjambre): personas detenidas, tema vedado.
+- Netanyahu presionaría a Trump por un ataque mayor contra Irán: un solo reporte (NYT) y sin poder leer las notas.
+
+Piezas de hoy: 5 de 6.
+
+Para que el monitoreo lea portadas hace falta dejar aprobado el permiso de lectura de páginas (WebFetch) en la tarea.
