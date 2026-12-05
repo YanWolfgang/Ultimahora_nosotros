@@ -1,0 +1,4 @@
+buscar: Nasdaq MarketSite Times Square
+buscar: New York Stock Exchange building Wall Street
+buscar: Wall Street street sign New York
+buscar: Nasdaq stock ticker display
