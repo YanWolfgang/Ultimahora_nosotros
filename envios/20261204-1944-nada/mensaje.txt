@@ -1,0 +1,14 @@
+⚪ Sin noticia (vuelta 19:38 h): no se publicó nada.
+
+Portadas: no pude abrir Infobae México y América, Milenio, El Financiero, Expansión, AP ni Reuters (la lectura de páginas volvió a fallar por un permiso sin respuesta y la red bloquea los medios). Revisé solo por búsqueda web, que da titulares pero no el texto, así que no puedo confirmar cifras ni nombres con dos fuentes.
+
+Descartadas:
+- Edmundo González regresa a Venezuela tras su exilio: ya está en Asana (ÚLTIMA_EDMUNDO GONZÁLEZ VUELVE A VENEZUELA, 3-dic).
+- Hackers ligados a China habrían entrado a la CIA y el FBI con IA: ya te la mandé como «para revisar» a las 18:44; sigue siendo exclusiva de un solo medio (NYT).
+- Incendio en el centro nuclear de Sarov, Rusia: hay muertos (tema vedado) y ya se publicó hoy.
+- Vance habría buscado canales con Irán vía funcionarios del Golfo: un solo reporte, sin poder leerlo.
+- Sheinbaum, mexicanos reclutados para la guerra Rusia-Ucrania: ya publicada hoy.
+
+Piezas de hoy: 5 de 6.
+
+Para que el monitoreo vuelva a leer páginas hace falta aprobar el permiso de WebFetch (o dejarlo aprobado en la tarea).
