@@ -1,0 +1,12 @@
+⚪ Sin noticia (vuelta 14:45 h): no se publicó nada.
+
+Ojo, segunda vuelta seguida con el mismo problema: la lectura de páginas (WebFetch) sigue bloqueada por un permiso que quedó sin responder. Sin abrir las notas no se puede verificar con dos medios, así que nada puede salir solo hasta que se resuelva.
+
+Portadas que no se pudieron leer: Infobae México, Infobae América, Infobae Últimas noticias, Euronews, Milenio, AP en español, Expansión, El Financiero y BBC Mundo. Solo revisé títulos de búsqueda web.
+
+Lo más fuerte que vi (sin poder verificar):
+- Eisenkot y el nuevo gobierno de Israel sin Netanyahu: su plazo vence hoy 6 de diciembre; no encontré anuncio formal. Si lo presenta, es pieza.
+- Final del Apertura 2026 de Liga MX: sin resultado todavía en las búsquedas.
+- MH370: sigue sin confirmación de Malasia u Ocean Infinity (ya se mandó como PARA REVISAR a las 09:40).
+
+Piezas de hoy: 0 de 6.
