@@ -1,4 +1,0 @@
-buscar: Mexican peso banknotes
-buscar: Banco de Mexico building
-buscar: Eccles Building Federal Reserve
-buscar: United States dollar banknotes
