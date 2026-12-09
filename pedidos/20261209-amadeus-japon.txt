@@ -1,0 +1,4 @@
+buscar: Japan Airlines Boeing 787 Haneda
+buscar: Haneda Airport Terminal 1 check-in counters
+buscar: Haneda Airport departure board
+buscar: Japan Airlines check-in counter
