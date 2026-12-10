@@ -35,9 +35,19 @@ for u in r.json().get("result", []):
     if not m or str((m.get("chat") or {}).get("id")) != str(CHAT):
         continue
     texto = (m.get("text") or m.get("caption") or "").strip()
+    t = datetime.fromtimestamp(m.get("date", 0), MX)
+    doc = m.get("document")
+    if doc:  # PDF u otro archivo (ej. temas de NL): se guarda en respuestas/archivos/<fecha>/
+        try:
+            fp = requests.get(f"{API}/getFile", params={"file_id": doc["file_id"]}, timeout=60).json()["result"]["file_path"]
+            nombre = "".join(c for c in (doc.get("file_name") or "archivo.pdf") if c.isalnum() or c in "._- ") or "archivo.pdf"
+            carpeta = f"respuestas/archivos/{t:%Y%m%d}"; os.makedirs(carpeta, exist_ok=True)
+            open(f"{carpeta}/{t:%H%M}-{nombre}", "wb").write(requests.get(f"https://api.telegram.org/file/bot{TOKEN}/{fp}", timeout=120).content)
+            texto = (texto + " " if texto else "") + f"[ARCHIVO: {carpeta}/{t:%H%M}-{nombre}]"
+        except Exception as e:
+            texto = (texto + " " if texto else "") + f"[ARCHIVO no se pudo bajar: {e}]"
     if not texto:
         continue
-    t = datetime.fromtimestamp(m.get("date", 0), MX)
     resp = (m.get("reply_to_message") or {}).get("message_id", "-")
     linea = f"{t:%H:%M} | {m.get('message_id')} | {resp} | {texto.replace(chr(10), ' / ')}\n"
     open(f"respuestas/{t:%Y%m%d}.txt", "a", encoding="utf-8").write(linea)
