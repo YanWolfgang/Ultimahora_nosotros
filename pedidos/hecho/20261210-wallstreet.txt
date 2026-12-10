@@ -1,4 +1,0 @@
-buscar: New York Stock Exchange facade
-buscar: New York Stock Exchange trading floor
-buscar: Wall Street sign street
-buscar: Nvidia headquarters Santa Clara
