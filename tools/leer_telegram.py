@@ -15,6 +15,13 @@ MX = timezone(timedelta(hours=-6))  # CDMX sin horario de verano
 
 offset = int(open(OFF).read().strip()) if os.path.exists(OFF) else 0
 r = requests.get(f"{API}/getUpdates", params={"offset": offset, "timeout": 0, "allowed_updates": '["message","callback_query"]'}, timeout=60)
+if r.status_code == 409:
+    from urllib.parse import urlparse
+    w = requests.get(f"{API}/getWebhookInfo", timeout=30).json().get("result", {})
+    host = urlparse(w.get("url") or "").netloc or "(sin webhook)"
+    nota = f"409: {r.json().get('description','')} | webhook: {host} | pendientes: {w.get('pending_update_count')}"
+    print(nota); open("respuestas/DIAGNOSTICO.txt", "w").write(nota + "\n")
+    sys.exit(0)
 r.raise_for_status()
 nuevos = 0
 for u in r.json().get("result", []):
