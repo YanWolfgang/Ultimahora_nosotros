@@ -20,5 +20,5 @@ La Action `telegram-respuestas` lee cada 5 minutos lo que Ian le escribe al bot 
 `respuestas/<AAAAMMDD>.txt` (`HH:MM | id | responde_a | texto`, hora CDMX). Para forzar una lectura
 al momento, haz push de cualquier archivo en `respuestas/pedir/`.
 Las automatizaciones de redacción guardan su estado del día en `redaccion/<AAAAMMDD>/`.
-El bot principal tiene un webhook (Worker `despertador-ultima-noticia`), así que la redacción usa un
-segundo bot: secret `TELEGRAM_REDACCION_TOKEN` (mismo `TELEGRAM_CHAT_ID`; Ian debe mandarle /start).
+El webhook viejo del bot (Worker `despertador-ultima-noticia`) se desconectó el 10-dic-2026 para poder leer respuestas.
+Si vuelve a aparecer un 409, queda anotado en `respuestas/DIAGNOSTICO.txt`.
