@@ -6,7 +6,9 @@ Formato de cada renglón:  HH:MM | <id_mensaje> | <responde_a_id o -> | texto (s
 import os, sys, requests
 from datetime import datetime, timezone, timedelta
 
-TOKEN, CHAT = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+# Usa el bot de redacción (el principal tiene webhook al Worker despertador-ultima-noticia)
+TOKEN = os.environ.get("TELEGRAM_REDACCION_TOKEN") or os.environ.get("TELEGRAM_BOT_TOKEN")
+CHAT = os.environ.get("TELEGRAM_CHAT_ID")
 if not TOKEN or not CHAT:
     print("Faltan los secrets TELEGRAM_BOT_TOKEN y TELEGRAM_CHAT_ID"); sys.exit(1)
 API = f"https://api.telegram.org/bot{TOKEN}"

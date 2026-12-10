@@ -19,6 +19,9 @@ def partes(texto, n=4000):
     return out
 
 def enviar(carpeta):
+    # Los envíos de redacción salen por el bot de redacción, si existe
+    tok = os.environ.get("TELEGRAM_REDACCION_TOKEN") if "-redaccion-" in carpeta else None
+    API = f"https://api.telegram.org/bot{tok or TOKEN}"
     imgs = sorted(f for f in os.listdir(carpeta) if f.lower().endswith((".jpg", ".jpeg", ".png")))[:10]
     if len(imgs) >= 2:
         files = {f"f{i}": open(os.path.join(carpeta, f), "rb") for i, f in enumerate(imgs)}
