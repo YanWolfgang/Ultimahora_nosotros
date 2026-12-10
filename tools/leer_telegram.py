@@ -21,7 +21,10 @@ if r.status_code == 409:
     from urllib.parse import urlparse
     w = requests.get(f"{API}/getWebhookInfo", timeout=30).json().get("result", {})
     host = urlparse(w.get("url") or "").netloc or "(sin webhook)"
-    nota = f"409: {r.json().get('description','')} | webhook: {host} | pendientes: {w.get('pending_update_count')}"
+    from datetime import datetime as _d
+    le = w.get("last_error_date"); le = _d.fromtimestamp(le, MX).strftime("%Y-%m-%d %H:%M") if le else "-"
+    nota = (f"409: {r.json().get('description','')} | webhook: {host} | pendientes: {w.get('pending_update_count')}"
+            f" | ultimo_error: {le} {w.get('last_error_message','')} | max_conn: {w.get('max_connections')} | updates: {w.get('allowed_updates')}")
     print(nota); open("respuestas/DIAGNOSTICO.txt", "w").write(nota + "\n")
     sys.exit(0)
 r.raise_for_status()
