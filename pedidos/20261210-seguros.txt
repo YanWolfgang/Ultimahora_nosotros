@@ -1,0 +1,4 @@
+buscar: Senado de la República México edificio Reforma
+buscar: hospital urgencias México entrada
+buscar: emergency room hospital entrance sign
+buscar: Senado de México pleno sesión
