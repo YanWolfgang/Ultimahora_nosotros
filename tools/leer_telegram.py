@@ -16,6 +16,10 @@ OFF = "respuestas/offset.txt"
 MX = timezone(timedelta(hours=-6))  # CDMX sin horario de verano
 
 offset = int(open(OFF).read().strip()) if os.path.exists(OFF) else 0
+# Ian autorizó (10-dic-2026) desconectar el webhook viejo del Worker despertador-ultima-noticia
+if os.path.exists("respuestas/pedir/desconectar-webhook.txt"):
+    d = requests.post(f"{API}/deleteWebhook", timeout=30).json()
+    print("deleteWebhook:", d.get("ok"), d.get("description"))
 r = requests.get(f"{API}/getUpdates", params={"offset": offset, "timeout": 0, "allowed_updates": '["message","callback_query"]'}, timeout=60)
 if r.status_code == 409:
     from urllib.parse import urlparse
@@ -28,6 +32,9 @@ if r.status_code == 409:
     print(nota); open("respuestas/DIAGNOSTICO.txt", "w").write(nota + "\n")
     sys.exit(0)
 r.raise_for_status()
+if os.path.exists("respuestas/DIAGNOSTICO.txt"):
+    os.remove("respuestas/DIAGNOSTICO.txt")
+open("respuestas/ULTIMA_LECTURA.txt", "w").write(datetime.now(MX).strftime("%Y-%m-%d %H:%M:%S") + "\n")
 nuevos = 0
 for u in r.json().get("result", []):
     offset = max(offset, u["update_id"] + 1)
