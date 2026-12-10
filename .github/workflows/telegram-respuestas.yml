@@ -1,0 +1,39 @@
+name: telegram-respuestas
+# Lee las respuestas de Ian al bot (cada 5 min de 6:00 a 23:55 CDMX) y las deja en respuestas/
+on:
+  schedule:
+    - cron: "*/5 12-23 * * *"
+    - cron: "*/5 0-5 * * *"
+  push:
+    branches: [main]
+    paths: ["respuestas/pedir/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: telegram-respuestas
+  cancel-in-progress: false
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - run: python tools/leer_telegram.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Guardar respuestas
+        run: |
+          git config user.name "nosotros-telegram-bot"
+          git config user.email "nosotros-telegram-bot@users.noreply.github.com"
+          rm -f respuestas/pedir/*.txt
+          git add -A respuestas
+          git diff --cached --quiet && exit 0
+          git commit -m "respuestas: $(date -u +%Y%m%dT%H%M%SZ)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
