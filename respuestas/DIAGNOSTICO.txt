@@ -1,1 +1,0 @@
-409: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first | webhook: despertador-ultima-noticia.villalobos897.workers.dev | pendientes: 0 | ultimo_error: -  | max_conn: 40 | updates: ['message', 'callback_query']
