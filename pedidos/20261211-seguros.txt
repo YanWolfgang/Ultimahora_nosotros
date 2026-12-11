@@ -1,0 +1,4 @@
+buscar: Palacio Legislativo de San Lázaro
+buscar: Cámara de Diputados México pleno
+buscar: urgencias hospital México
+buscar: emergency room entrance hospital sign
