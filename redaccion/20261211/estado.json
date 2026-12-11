@@ -1,21 +1,60 @@
 {
   "fecha": "20261211",
   "dia": "viernes",
-  "bloques_hoy": ["A"],
+  "bloques_hoy": [
+    "A"
+  ],
   "A": {
     "menu_enviado": "08:05",
     "opciones": {
-      "1": {"tema": "Ucrania publica lista de 64 mexicanos reclutados por Rusia", "fuentes": ["https://abcnoticias.mx/nacional/2026/12/10/publican-lista-de-64-mexicanos-reclutados-por-rusia-para-luchar-contra-ucrania-298190.html", "https://www.unotv.com/internacional/ucrania-publica-lista-de-64-mexicanos-presuntamente-reclutados-por-el-ejercito-ruso/", "https://www.unotv.com/estados/nuevo-leon/desaparece-mecanico-regiomontano-tras-viajar-a-rusia-por-supuesta-oferta-de-trabajo/"], "estrella": true},
-      "2": {"tema": "Ébola en RD Congo, segundo brote más mortífero", "fuentes": ["https://www.swissinfo.ch/spa/jueves%2c-10-de-diciembre-de-2026/92515886"], "estrella": true},
-      "3": {"tema": "IMPI decomisa más de 6 mil prendas deportivas piratas en NL", "fuentes": ["https://www.excelsior.com.mx/nacional/decomiso-ropa-deportiva-nuevo-leon"]},
-      "4": {"tema": "DEA y México incautan 474 kg de metanfetamina en Tijuana", "fuentes": ["https://abcnoticias.mx/nacional/2026/12/10/dea-incauta-con-ayuda-de-mexico-474-kg-de-metanfetamina-en-tijuana-298180.html"]},
-      "5": {"tema": "China compra crudo venezolano tras negociar con Washington", "fuentes": ["https://www.jornada.com.mx/2026/12/09/mundo/020n2mun"]},
-      "6": {"tema": "Navi Pillay recibe el Nobel de la Paz entre críticas de Trump", "fuentes": ["https://www.jornada.com.mx/2026/12/09/mundo/022n4mun"]}
+      "1": {
+        "tema": "Ucrania publica lista de 64 mexicanos reclutados por Rusia",
+        "fuentes": [
+          "https://abcnoticias.mx/nacional/2026/12/10/publican-lista-de-64-mexicanos-reclutados-por-rusia-para-luchar-contra-ucrania-298190.html",
+          "https://www.unotv.com/internacional/ucrania-publica-lista-de-64-mexicanos-presuntamente-reclutados-por-el-ejercito-ruso/",
+          "https://www.unotv.com/estados/nuevo-leon/desaparece-mecanico-regiomontano-tras-viajar-a-rusia-por-supuesta-oferta-de-trabajo/"
+        ],
+        "estrella": true
+      },
+      "2": {
+        "tema": "Ébola en RD Congo, segundo brote más mortífero",
+        "fuentes": [
+          "https://www.swissinfo.ch/spa/jueves%2c-10-de-diciembre-de-2026/92515886"
+        ],
+        "estrella": true
+      },
+      "3": {
+        "tema": "IMPI decomisa más de 6 mil prendas deportivas piratas en NL",
+        "fuentes": [
+          "https://www.excelsior.com.mx/nacional/decomiso-ropa-deportiva-nuevo-leon"
+        ]
+      },
+      "4": {
+        "tema": "DEA y México incautan 474 kg de metanfetamina en Tijuana",
+        "fuentes": [
+          "https://abcnoticias.mx/nacional/2026/12/10/dea-incauta-con-ayuda-de-mexico-474-kg-de-metanfetamina-en-tijuana-298180.html"
+        ]
+      },
+      "5": {
+        "tema": "China compra crudo venezolano tras negociar con Washington",
+        "fuentes": [
+          "https://www.jornada.com.mx/2026/12/09/mundo/020n2mun"
+        ]
+      },
+      "6": {
+        "tema": "Navi Pillay recibe el Nobel de la Paz entre críticas de Trump",
+        "fuentes": [
+          "https://www.jornada.com.mx/2026/12/09/mundo/022n4mun"
+        ]
+      }
     },
     "recordatorio": null,
-    "eleccion": null,
-    "tareas_creadas": [],
-    "cerrado": false
+    "eleccion": "1 2 (Ian, 08:21)",
+    "tareas_creadas": [
+      "1221425886499703",
+      "1221425784669184"
+    ],
+    "cerrado": true
   },
   "archivos_usados": []
 }
