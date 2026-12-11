@@ -1,7 +1,0 @@
-buscar: Punch Japanese macaque Ichikawa
-buscar: Punch monkey Ichikawa zoo
-buscar: Ichikawa Zoological and Botanical Garden
-buscar: 市川市動植物園 サル山
-buscar: 市川市動植物園
-buscar: Japanese macaque infant
-buscar: Djungelskog orangutan
