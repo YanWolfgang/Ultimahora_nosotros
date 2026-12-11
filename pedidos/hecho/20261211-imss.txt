@@ -1,4 +1,0 @@
-buscar: Instituto Mexicano del Seguro Social edificio
-buscar: IMSS Paseo de la Reforma
-buscar: Zoé Robledo
-buscar: IMSS clínica México
