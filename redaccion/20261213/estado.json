@@ -1,0 +1,26 @@
+{
+  "fecha": "20261213",
+  "dia": "domingo",
+  "bloques_hoy": ["C"],
+  "C": {
+    "menu_enviado": "12:00",
+    "opciones": {
+      "L1": {"tema": "Cumbre G20 Miami 14-15 dic; Sheinbaum y posible reunión con Trump", "fuentes": ["https://www.nmas.com.mx/politica/sheinbaum-viajara-a-miami-del-13-al-15-de-diciembre-para-participar-en-la-cumbre-del-g20/", "https://www.telemundo.com/noticias/noticias-telemundo/internacional/mexico-confirma-reunion-donald-trump-claudia-sheinbaum-g20-florida-rcna610927", "https://www.elimparcial.com/mexico/2026/12/11/sheinbaum-dice-que-aun-no-hay-fecha-para-reunion-con-trump-en-el-g20/", "https://www.infobae.com/america/agencias/2026/12/12/temas-del-dia-de-internacional-del-sabado-12-de-diciembre-de-2026-1200-gmt/"], "estrella": true},
+      "L2": {"tema": "ASF pide a UIF congelar cuentas de Samuel García y Rocha Moya; Samuel niega", "fuentes": ["https://www.infobae.com/mexico/2026/12/12/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-viernes-12-de-diciembre-asf-pide-congelar-cuentas-bancarias-de-ruben-rocha-moya-y-samuel-garcia/", "https://codigoqro.mx/nota/region-4/2026/12/12/no-tengo-las-cuentas-congeladas-samuel-garcia"], "estrella": true},
+      "L3": {"tema": "Explosión en fábrica de explosivos en Baric, Serbia", "fuentes": ["https://www.france24.com/es/europa/20261212-una-enorme-explosi%C3%B3n-en-una-f%C3%A1brica-en-serbia-causa-varias-v%C3%ADctimas-mortales-y-m%C3%A1s-de-mil-heridos", "https://www.swissinfo.ch/spa/serbia-no-descarta-un-sabotaje-en-la-explosi%C3%B3n-que-ha-causado-700-heridos-y-varios-muertos/92531722", "https://www.infodefensa.com/texto-diario/mostrar/6129717/autoriades-no-descartan-sabotaje-explosiones-fabrica-explosivos-serbia-dejan-menos-siete-muertos-1300-heridos", "https://www.infobae.com/america/mundo/2026/12/12/en-vivo-explosiones-en-serbia/"], "estrella": true},
+      "L4": {"tema": "Corte Suprema de EU frena regreso del TPS a venezolanos", "fuentes": ["https://www.elnuevodia.com/noticias/mundo/notas/corte-suprema-suspende-temporalmente-orden-que-podria-restituir-protecciones-a-migrantes-venezolanos/", "https://revistamercado.do/money-invest/daily-news/tps-venezuela-corte-suprema-frena-regreso-kagan/", "https://keyt.com/latino/cnn-spanish/2026/12/10/tribunal-de-apelaciones-falla-a-favor-venezolanos-con-tps-pero-trump-recurre-a-la-corte-suprema-que-sigue/"], "estrella": true},
+      "L5": {"tema": "Salario mínimo 2027 sube 10.5%", "fuentes": ["https://politica.expansion.mx/mexico/2026/12/07/salario-minimo-2027-aumenta-10-5", "https://www.excelsior.com.mx/nacional/sheinbaum-anuncia-aumento-10-5-salario-minimo"]},
+      "L6": {"tema": "Mala calidad del aire en Monterrey", "fuentes": ["https://www.milenio.com/comunidad/mala-calidad-aire-monterrey-estaciones-12-diciembre-2026"]},
+      "L7": {"tema": "Japón baja IVA de alimentos de 8% a 1% por dos años", "fuentes": ["https://www.infobae.com/america/agencias/2026/12/12/temas-del-dia-de-internacional-del-sabado-12-de-diciembre-de-2026-1200-gmt/"]},
+      "L8": {"tema": "Recapturan a El Qué Show del Cártel Arellano Félix", "fuentes": ["https://www.infobae.com/mexico/2026/12/12/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-viernes-12-de-diciembre-asf-pide-congelar-cuentas-bancarias-de-ruben-rocha-moya-y-samuel-garcia/"]},
+      "N1": {"tema": "G20 Miami: qué se juega México frente a Trump", "fuentes": ["https://www.nmas.com.mx/politica/sheinbaum-viajara-a-miami-del-13-al-15-de-diciembre-para-participar-en-la-cumbre-del-g20/", "https://www.unotv.com/nacional/sheinbaum-y-trump-se-reuniran-en-diciembre-confirma-cancilleria-acuerdo-comercial-entre-los-temas/"], "estrella": true},
+      "N2": {"tema": "ASF contra Samuel García: triangulación de recursos", "fuentes": ["https://www.infobae.com/mexico/2026/12/12/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-viernes-12-de-diciembre-asf-pide-congelar-cuentas-bancarias-de-ruben-rocha-moya-y-samuel-garcia/", "https://codigoqro.mx/nota/region-4/2026/12/12/no-tengo-las-cuentas-congeladas-samuel-garcia"]},
+      "N3": {"tema": "Serbia: explosión en Baric y la hipótesis del sabotaje", "fuentes": ["https://www.france24.com/es/europa/20261212-una-enorme-explosi%C3%B3n-en-una-f%C3%A1brica-en-serbia-causa-varias-v%C3%ADctimas-mortales-y-m%C3%A1s-de-mil-heridos", "https://www.swissinfo.ch/spa/serbia-no-descarta-un-sabotaje-en-la-explosi%C3%B3n-que-ha-causado-700-heridos-y-varios-muertos/92531722"]}
+    },
+    "recordatorio": null,
+    "eleccion": null,
+    "tareas_creadas": [],
+    "cerrado": false
+  },
+  "archivos_usados": []
+}
