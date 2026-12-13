@@ -1,0 +1,12 @@
+⚪ Sin noticia (vuelta 13:32 h): no se publicó nada.
+
+Portadas: sexta vuelta seguida sin poder leer ninguna. Infobae México, Infobae América, Milenio, El Financiero y AP en español fallaron otra vez porque la lectura de páginas pide un permiso que nadie aprueba en las vueltas automáticas. La búsqueda web solo devuelve títulos y enlaces, sin texto, así que no se puede verificar nada con dos medios.
+
+Lo más fuerte visto (descartado):
+1. Reunión Sheinbaum-Trump en el G20 de Miami (Telemundo, Excélsior, El Imparcial): los títulos más recientes (11 dic) dicen que aún no hay fecha; sin hecho nuevo confirmado y sin texto para verificar.
+2. Frente Frío 12 con heladas en 13 estados (Infobae, Tribuna): pronóstico de rutina, no pasa el filtro de WhatsApp.
+3. FGR catea residencia de Michelle Núñez (Infobae): persona investigada, tema vedado.
+
+Piezas de hoy: 0 de 6.
+
+Para arreglarlo: abre la tarea programada en la app y permite la lectura de páginas web (o activa la aprobación automática). Mientras no, el monitoreo no puede publicar.
