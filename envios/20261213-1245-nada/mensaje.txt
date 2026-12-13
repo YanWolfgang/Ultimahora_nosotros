@@ -1,0 +1,13 @@
+⚪ Sin noticia (vuelta 12:32 h): no se publicó nada.
+
+Portadas: quinta vuelta seguida sin poder leer ninguna. Infobae México, Infobae América, Milenio, El Financiero, Expansión, AP en español y Reuters fallaron todas porque la lectura de páginas pide un permiso que nadie aprueba en las vueltas automáticas. La búsqueda web solo devuelve títulos y enlaces, sin texto, así que no se puede verificar con dos medios.
+
+Lo más fuerte visto (descartado):
+1. Frente Frío 12: heladas de 0 a 5 °C en 13 estados el lunes (Infobae, Tribuna): pronóstico de rutina, no pasa el filtro de WhatsApp y sin texto para verificar.
+2. FGR catea residencia de Michelle Núñez (Infobae, en vivo de seguridad): persona investigada, tema vedado.
+3. Incendio en hotel de Tulum con seis palapas afectadas (La Verdad): un solo medio y sin texto para verificar.
+4. Sismo de magnitud 4.0 en Chiapas (Infobae, Heraldo): menor, no es noticia para compartir.
+
+Piezas de hoy: 0 de 6.
+
+Para arreglarlo: abre la tarea programada en la app y permite la lectura de páginas web (o activa la aprobación automática). Mientras no, el monitoreo no puede publicar.
