@@ -1,0 +1,12 @@
+⚪ Sin noticia (vuelta 11:32 h): no se publicó nada.
+
+Portadas: cuarta vuelta seguida sin poder leer ninguna. Infobae México, Milenio, El Financiero, Reuters y AP en español fallaron otra vez porque la lectura de páginas pide un permiso que nadie aprueba en las vueltas automáticas. Infobae América y Expansión no se intentaron por la misma razón. La búsqueda web solo devuelve títulos y enlaces, sin el texto, así que no hay forma de verificar con dos medios.
+
+Lo más fuerte visto (descartado):
+1. Sismo de magnitud 4.0 en Chiapas (Infobae): menor, no pasa el filtro de WhatsApp y sin texto para verificar.
+2. Temas del día de EFE e Infobae (resúmenes de agencia): solo el título, sin contenido que leer.
+3. Sheinbaum y la cumbre del G20 en Miami: agenda prevista, sin hecho nuevo verificable.
+
+Piezas de hoy: 0 de 6.
+
+Para arreglarlo: abre la tarea programada en la app y permite la lectura de páginas web (o activa la aprobación automática). Mientras no, el monitoreo no puede publicar.
