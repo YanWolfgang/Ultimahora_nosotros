@@ -1,5 +1,0 @@
-buscar: tomatoes market Mexico
-buscar: jitomate mercado
-buscar: Central de Abasto Ciudad de México
-buscar: tomatoes pile red
-buscar: Profeco
