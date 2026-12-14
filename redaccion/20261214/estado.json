@@ -1,23 +1,75 @@
 {
  "fecha": "20261214",
  "dia": "lunes",
- "bloques_hoy": ["A", "B", "C"],
+ "bloques_hoy": [
+  "A",
+  "B",
+  "C"
+ ],
  "A": {
-  "menu_enviado": "08:00",
+  "menu_enviado": "07:59",
   "opciones": {
-   "1": {"tema": "Arranca G20 en Miami; Sheinbaum sin reunión confirmada con Trump", "fuentes": ["https://www.infobae.com/mexico/2026/12/13/sheinbaum-y-trump-no-se-reuniran-en-el-g20-de-miami-roberto-velasco-descarta-por-ahora-encuentro/", "https://www.cronica.com.mx/nacional/2026/12/13/sheinbaum-llega-a-miami-para-el-g20-pero-todavia-no-tiene-confirmada-una-reunion-con-trump/", "https://www.informador.mx/internacional/sheinbaum-llega-a-miami-para-la-cumbre-del-g20-aun-no-confirma-reunion-con-trump-20261213-0062.html"], "estrella": true},
-   "2": {"tema": "Mariana Rodríguez arranca precampaña por la gubernatura de NL", "fuentes": ["https://www.jornada.com.mx/2026/12/14/estados/025n1est", "https://www.excelsior.com.mx/nacional/mariana-rodriguez-registra-como-precandidata-mc-nuevo-leon", "https://abcnoticias.mx/local/2026/12/7/mariana-rodriguez-se-registra-como-aspirante-a-la-gubernatura-de-nuevo-leon-297780.html"], "estrella": true},
-   "3": {"tema": "Serbia: luto nacional tras explosión en fábrica de Baric", "fuentes": ["https://www.infobae.com/america/agencias/2026/12/13/temas-del-dia-de-internacional-del-domingo-13-de-diciembre-de-2026-1200-gmt/"]},
-   "4": {"tema": "España: Sánchez y Feijóo inician traspaso de poderes", "fuentes": ["https://www.vozpopuli.com/espana/politica/feijoo-y-sanchez-se-reuniran-en-moncloa-el-lunes-14-de-diciembre-para-iniciar-el-traspaso-de-poderes.html", "https://www.diarimes.com/es/actualidad/261209/sanchez-feijoo-reuniran-14-diciembre-moncloa-empezar-traspaso-poderes_246255.html"]},
-   "5": {"tema": "Peso suma cuatro semanas de pérdidas; dólar en 19.95", "fuentes": ["https://elmanana.com.mx/nacional/2026/12/14/tipo-de-cambio-del-dolar-hoy-14-de-diciembre-de-2026-en-mexico-186105.html", "https://www.unotv.com/dolar-hoy/dolar-en-19-92-pesos-asi-comienza-la-jornada-cambiaria-de-este-lunes-14-de-diciembre/", "https://www.milenio.com/negocios/precio-del-dolar-hoy-14-diciembre-2026-a-cuanto-cotiza-en-vivo-atm"]},
-   "6": {"tema": "Venezuela salda deuda con el BID (2,870 mdd)", "fuentes": ["https://eldiario.com/2026/12/11/venezuela-salda-deuda-bid/"]}
+   "1": {
+    "tema": "Arranca G20 en Miami; Sheinbaum sin reunión confirmada con Trump",
+    "fuentes": [
+     "https://www.infobae.com/mexico/2026/12/13/sheinbaum-y-trump-no-se-reuniran-en-el-g20-de-miami-roberto-velasco-descarta-por-ahora-encuentro/",
+     "https://www.cronica.com.mx/nacional/2026/12/13/sheinbaum-llega-a-miami-para-el-g20-pero-todavia-no-tiene-confirmada-una-reunion-con-trump/",
+     "https://www.informador.mx/internacional/sheinbaum-llega-a-miami-para-la-cumbre-del-g20-aun-no-confirma-reunion-con-trump-20261213-0062.html"
+    ],
+    "estrella": true
+   },
+   "2": {
+    "tema": "Mariana Rodríguez arranca precampaña por la gubernatura de NL",
+    "fuentes": [
+     "https://www.jornada.com.mx/2026/12/14/estados/025n1est",
+     "https://www.excelsior.com.mx/nacional/mariana-rodriguez-registra-como-precandidata-mc-nuevo-leon",
+     "https://abcnoticias.mx/local/2026/12/7/mariana-rodriguez-se-registra-como-aspirante-a-la-gubernatura-de-nuevo-leon-297780.html"
+    ],
+    "estrella": true
+   },
+   "3": {
+    "tema": "Serbia: luto nacional tras explosión en fábrica de Baric",
+    "fuentes": [
+     "https://www.infobae.com/america/agencias/2026/12/13/temas-del-dia-de-internacional-del-domingo-13-de-diciembre-de-2026-1200-gmt/"
+    ]
+   },
+   "4": {
+    "tema": "España: Sánchez y Feijóo inician traspaso de poderes",
+    "fuentes": [
+     "https://www.vozpopuli.com/espana/politica/feijoo-y-sanchez-se-reuniran-en-moncloa-el-lunes-14-de-diciembre-para-iniciar-el-traspaso-de-poderes.html",
+     "https://www.diarimes.com/es/actualidad/261209/sanchez-feijoo-reuniran-14-diciembre-moncloa-empezar-traspaso-poderes_246255.html"
+    ]
+   },
+   "5": {
+    "tema": "Peso suma cuatro semanas de pérdidas; dólar en 19.95",
+    "fuentes": [
+     "https://elmanana.com.mx/nacional/2026/12/14/tipo-de-cambio-del-dolar-hoy-14-de-diciembre-de-2026-en-mexico-186105.html",
+     "https://www.unotv.com/dolar-hoy/dolar-en-19-92-pesos-asi-comienza-la-jornada-cambiaria-de-este-lunes-14-de-diciembre/",
+     "https://www.milenio.com/negocios/precio-del-dolar-hoy-14-diciembre-2026-a-cuanto-cotiza-en-vivo-atm"
+    ]
+   },
+   "6": {
+    "tema": "Venezuela salda deuda con el BID (2,870 mdd)",
+    "fuentes": [
+     "https://eldiario.com/2026/12/11/venezuela-salda-deuda-bid/"
+    ]
+   }
   },
   "recordatorio": null,
-  "eleccion": null,
-  "tareas_creadas": [],
+  "eleccion": "2 6 (Ian, 07:59: \"2 y 6\")",
+  "tareas_creadas": [
+   "1221486713400467",
+   "1221486792998474"
+  ],
+  "cerrado": true
+ },
+ "B": {
+  "menu_enviado": null,
   "cerrado": false
  },
- "B": {"menu_enviado": null, "cerrado": false},
- "C": {"menu_enviado": null, "cerrado": false},
+ "C": {
+  "menu_enviado": null,
+  "cerrado": false
+ },
  "archivos_usados": []
 }
