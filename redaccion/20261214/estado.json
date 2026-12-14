@@ -64,7 +64,53 @@
   "cerrado": true
  },
  "B": {
-  "menu_enviado": null,
+  "menu_enviado": "10:00",
+  "opciones": {
+   "1": {
+    "tema": "Tregua de Navidad de 1914",
+    "fuentes": [
+     "https://www.teletica.com/deutsche-welle/tregua-de-navidad-en-1914-paz-en-medio-de-la-guerra_399227",
+     "https://www.nationalgeographicla.com/historia/2024/11/como-fue-la-tregua-de-navidad-durante-la-primera-guerra-mundial-segun-los-historiadores",
+     "https://www.eldebate.com/historia/20231225/tregua-navidad-1914-cuando-masacre-paralizo-nacimiento-cristo_162561.html"
+    ],
+    "estrella": true
+   },
+   "2": {
+    "tema": "Nochebuena, flor mexicana de la Navidad",
+    "fuentes": [
+     "https://www.gaceta.unam.mx/nochebuena-la-flor-que-mexico-le-regalo-a-la-navidad/",
+     "https://www.nmas.com.mx/ciudad-de-mexico/estilo-de-vida/este-es-el-origen-de-la-nochebuena-la-flor-mexicana-que-conquista-al-mundo-en-navidad/",
+     "https://www.mexicodesconocido.com.mx/origen-de-la-nochebuena.html"
+    ],
+    "estrella": true
+   },
+   "3": {
+    "tema": "Ajolote: regeneración y peligro de extinción",
+    "fuentes": [
+     "https://cnnespanol.cnn.com/2024/02/21/ajolotes-mexico-llamado-tierra-orix",
+     "https://elespanol.com/enclave-ods/historias/20231103/plan-salvar-axolote-salamandra-podria-clave-conseguir-regeneracion-humanos/804919625_0.html"
+    ]
+   },
+   "4": {
+    "tema": "Hombre de Somerton (caso Tamam Shud)",
+    "fuentes": [
+     "https://www.smithsonianmag.com/smart-news/have-scholars-finally-identified-the-mysterious-somerton-man-180980540/",
+     "https://www.eldebate.com/sociedad/20220802/desvelan-misterio-caso-tamam-shud-mas-70-anos-despues.html",
+     "https://www.canberratimes.com.au/story/7836024/mystery-solved-research-reveals-somerton-mans-identity/"
+    ]
+   },
+   "5": {
+    "tema": "Cráter de Chicxulub",
+    "fuentes": [
+     "https://www.eluniversal.com.mx/ciencia-y-salud/asi-fue-el-ultimo-dia-de-los-dinosaurios-cronologia-de-su-extincion/",
+     "https://www.nmas.com.mx/ciencia-tecnologia/descubrimientos/nasa-asi-es-el-crater-de-chicxulub-lugar-donde-se-impacto-el-asteroide-que-extinguio-a-los/",
+     "https://www.mexicodesconocido.com.mx/crater-de-chicxulumb-extincion-dinosaurios-esta-en-yucatan.html"
+    ]
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
   "cerrado": false
  },
  "C": {
