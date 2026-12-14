@@ -195,9 +195,12 @@
    }
   },
   "recordatorio": "12:58",
-  "eleccion": null,
-  "tareas_creadas": [],
-  "cerrado": false
+  "eleccion": "L1 L2 L4 L6 N3 (Ian, 13:01: \"1,2,4 y 6 NR n3\"; a las 12:59 había dicho \"Úsalos tuyos\")",
+  "tareas_creadas": [
+   "1221503700004933",
+   "1221503716095475"
+  ],
+  "cerrado": true
  },
  "archivos_usados": []
 }
