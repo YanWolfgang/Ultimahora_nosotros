@@ -117,7 +117,86 @@
   "cerrado": true
  },
  "C": {
-  "menu_enviado": null,
+  "menu_enviado": "11:59",
+  "opciones": {
+   "L1": {
+    "tema": "G20 en Doral: Sheinbaum sin reunión con Trump",
+    "fuentes": [
+     "https://jornada.com.mx/noticia/2026/12/14/economia/sheinbaum-arriba-a-la-sede-del-g20-descartada-reunion-con-trump",
+     "https://www.infobae.com/estados-unidos/2026/12/14/en-vivo-cumbre-del-g20-en-miami/"
+    ],
+    "estrella": true
+   },
+   "L2": {
+    "tema": "Terremoto 5.8 en Gansu, China, al menos 61 muertos",
+    "fuentes": [
+     "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-lunes-14-de-diciembre-de-2026-1200-gmt-DC25504755"
+    ],
+    "estrella": true
+   },
+   "L3": {
+    "tema": "Frente frío 12: Monterrey hasta 4 grados",
+    "fuentes": [
+     "https://mvsnoticias.com/nuevo-leon/2026/12/14/frente-frio-12-llega-a-monterrey-bajara-a-4-grados-756792.html",
+     "https://www.milenio.com/el-clima/clima-monterrey-hoy-lunes-14-diciembre-2026"
+    ],
+    "estrella": true
+   },
+   "L4": {
+    "tema": "Israel aprueba comisión estatal sobre el 7 de octubre",
+    "fuentes": [
+     "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-lunes-14-de-diciembre-de-2026-1200-gmt-DC25504755"
+    ],
+    "estrella": true
+   },
+   "L5": {
+    "tema": "Récord de empleo formal: 23.2 millones en noviembre",
+    "fuentes": [
+     "https://www.elfinanciero.com.mx/nacional/2026/12/14/claudia-sheinbaum-mananera-temas-hoy-14-de-diciembre-de-2026-en-vivo/"
+    ]
+   },
+   "L6": {
+    "tema": "Sánchez y Feijóo inician traspaso de poder",
+    "fuentes": [
+     "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-lunes-14-de-diciembre-de-2026-1200-gmt-DC25504755"
+    ]
+   },
+   "L7": {
+    "tema": "Crecida del río Paraguay: casi 30 mil desplazados",
+    "fuentes": [
+     "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-lunes-14-de-diciembre-de-2026-1200-gmt-DC25504755"
+    ]
+   },
+   "L8": {
+    "tema": "ONU: 5.3 millones de somalíes con hambre aguda",
+    "fuentes": [
+     "https://www.infobae.com/america/agencias/2026/12/14/la-onu-alerta-de-que-53-millones-de-somalis-pasan-hambre-aguda-y-pide-mas-fondos-de-ayuda/"
+    ]
+   },
+   "N1": {
+    "tema": "Golfo Pérsico: Irán, Kuwait y Ormuz",
+    "fuentes": [
+     "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-lunes-14-de-diciembre-de-2026-1200-gmt-DC25504755"
+    ],
+    "estrella": true
+   },
+   "N2": {
+    "tema": "Mexicanos reclutados para la guerra Rusia-Ucrania",
+    "fuentes": [
+     "https://www.elfinanciero.com.mx/nacional/2026/12/14/claudia-sheinbaum-mananera-temas-hoy-14-de-diciembre-de-2026-en-vivo/",
+     "https://www.infobae.com/mexico/2026/12/14/la-mananera-de-la-presidenta-claudia-sheinbaum-hoy-lunes-14-de-diciembre/"
+    ]
+   },
+   "N3": {
+    "tema": "Israel investigará el 7 de octubre",
+    "fuentes": [
+     "https://unitel.bo/noticias/agencias/temas-del-dia-de-efe-internacional-del-lunes-14-de-diciembre-de-2026-1200-gmt-DC25504755"
+    ]
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
   "cerrado": false
  },
  "archivos_usados": []
