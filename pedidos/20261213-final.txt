@@ -1,0 +1,4 @@
+buscar: Estadio Akron
+buscar: Estadio Akron Chivas
+buscar: Cruz Azul aficion estadio
+buscar: Estadio Banorte Azteca
