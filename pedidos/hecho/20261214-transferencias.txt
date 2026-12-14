@@ -1,5 +1,0 @@
-buscar: Banco de México edificio
-buscar: Bank of Mexico building Mexico City
-buscar: QR code payment smartphone
-buscar: mobile banking app smartphone
-buscar: QR code scanning phone shop
