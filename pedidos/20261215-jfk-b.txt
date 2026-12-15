@@ -1,0 +1,3 @@
+buscar: John F. Kennedy International Airport aerial
+buscar: Terminal 4 JFK airport apron
+buscar: JFK airport control tower
