@@ -162,8 +162,11 @@
   },
   "recordatorio": null,
   "eleccion": "L1 L2 L6 L4 N2 (Ian, 12:09: \"1,2,6 y 4 y n2\")",
-  "tareas_creadas": [],
-  "cerrado": false
+  "tareas_creadas": [
+   "1221546272400762",
+   "1221546307176524"
+  ],
+  "cerrado": true
  },
  "D": {
   "menu_enviado": "11:59",
