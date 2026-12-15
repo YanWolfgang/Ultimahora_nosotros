@@ -1,6 +1,0 @@
-buscar: Porto de Santos
-buscar: container terminal Vancouver port
-buscar: Manzanillo port Mexico container
-buscar: bandera México Zócalo
-buscar: Miami skyline aerial
-buscar: container ship aerial
