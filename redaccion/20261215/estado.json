@@ -1,0 +1,84 @@
+{
+ "fecha": "20261215",
+ "dia": "martes",
+ "bloques_hoy": [
+  "A",
+  "C",
+  "D"
+ ],
+ "A": {
+  "menu_enviado": "07:59",
+  "opciones": {
+   "1": {
+    "tema": "Samuel García niega cuentas congeladas por la UIF",
+    "fuentes": [
+     "https://www.infobae.com/mexico/2026/12/15/samuel-garcia-niega-cuentas-congeladas-y-dice-que-su-dinero-sigue-activo-acusa-maniobras-por-eleccion-de-2027/",
+     "https://elnorte.com/y-dice-gobernador-que-no-le-han-congelado-sus-cuentas/ar3333223",
+     "https://www.elfinanciero.com.mx/estados/2026/12/12/no-tengo-nada-que-esconder-samuel-garcia-niega-que-la-uif-congelara-sus-cuentas-bancarias/",
+     "https://elporvenir.mx/local/confirma-la-uif-congelacion-de-cuentas-de-samuel-y-su-padre/1053899",
+     "https://www.cronica.com.mx/nacional/2026/12/14/al-dia-de-hoy-mis-cuentas-siguen-activas-samuel-garcia-al-rechazar-bloque-de-la-uif/"
+    ],
+    "estrella": true
+   },
+   "2": {
+    "tema": "Mayor canje de prisioneros Rusia-Ucrania",
+    "fuentes": [
+     "https://es-us.noticias.yahoo.com/bielorrusia-anuncia-canje-prisioneros-rusos-073852913.html",
+     "https://es-us.noticias.yahoo.com/bielorrusia-acoge-intercambio-presos-rusia-092820125.html",
+     "https://www.infobae.com/america/agencias/2026/12/15/temas-del-dia-de-efe-internacional-del-martes-15-de-diciembre-de-2026-1200-gmt/"
+    ],
+    "estrella": true
+   },
+   "3": {
+    "tema": "Venezuela: indulto a más de 1,000",
+    "fuentes": [
+     "https://www.telemundo.com/noticias/noticias-telemundo/internacional/delcy-rodriguez-anuncia-indultos-para-mas-de-1000-personas-con-condena-rcna614638",
+     "https://www.lagaceta.com.ar/nota/1167039/mundo/delcy-rodriguez-firmo-indulto-venezuela-para-mas-1000-personas-condenadas-o-procesadas-motivos-politicos.html"
+    ]
+   },
+   "4": {
+    "tema": "Corea del Sur: IA gratuita",
+    "fuentes": [
+     "https://www.infobae.com/tecno/2026/12/14/corea-del-sur-lanzo-una-ia-gratuita-para-toda-su-poblacion-con-modelos-propios/",
+     "https://www.infobae.com/america/agencias/2026/12/15/corea-del-sur-lanza-tres-servicios-gratuitos-de-ia-para-universalizar-su-acceso/",
+     "https://www.conclusion.com.ar/internacionales/corea-del-sur-lanza-un-servicio-gratuito-de-inteligencia-artificial-respaldado-por-el-estado/12/2026/"
+    ]
+   },
+   "5": {
+    "tema": "Hugo Aguilar, salida de la SCJN",
+    "fuentes": [
+     "https://www.elfinanciero.com.mx/nacional/2026/12/15/hugo-aguilar-pone-fecha-a-su-salida-de-la-scjn-mi-periodo-tiene-vigencia/",
+     "https://www.jornada.com.mx/2026/12/15/politica/003n2pol?partner=rss"
+    ]
+   },
+   "6": {
+    "tema": "El Viceroy en corte de NY",
+    "fuentes": [
+     "https://www.excelsior.com.mx/internacional/aplazan-audiencia-vicente-carrillo-fuentes-viceroy-defensa-busca-acuerdo",
+     "https://www.infobae.com/america/agencias/2026/12/15/temas-del-dia-de-efe-internacional-del-martes-15-de-diciembre-de-2026-1200-gmt/"
+    ]
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ },
+ "C": {
+  "menu_enviado": null,
+  "opciones": {},
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ },
+ "D": {
+  "menu_enviado": null,
+  "opciones": {},
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ },
+ "archivos_usados": []
+}
