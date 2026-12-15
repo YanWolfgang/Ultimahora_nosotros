@@ -212,9 +212,12 @@
    }
   },
   "recordatorio": "13:00",
-  "eleccion": null,
-  "tareas_creadas": [],
-  "cerrado": false
+  "eleccion": "R1 R2 (recomendadas, sin respuesta de Ian a las 15:00)",
+  "tareas_creadas": [
+   "1221549923076254",
+   "1221549793687881"
+  ],
+  "cerrado": true
  },
  "archivos_usados": []
 }
