@@ -1,5 +1,0 @@
-buscar: MacBook Pro desk
-buscar: MacBook Air keyboard
-buscar: iMac desktop workspace
-buscar: Apple Magic Mouse
-buscar: MacBook macOS screen

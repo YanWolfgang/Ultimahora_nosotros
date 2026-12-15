@@ -1,7 +1,0 @@
-buscar: OpenAI headquarters San Francisco
-buscar: Pioneer Building San Francisco
-buscar: ChatGPT laptop screen
-buscar: OpenAI ChatGPT smartphone
-buscar: computer microphone desk
-buscar: laptop keyboard mouse desk dark
-buscar: Sam Altman 2025
