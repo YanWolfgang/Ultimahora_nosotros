@@ -161,7 +161,7 @@
    }
   },
   "recordatorio": null,
-  "eleccion": null,
+  "eleccion": "L1 L2 L6 L4 N2 (Ian, 12:09: \"1,2,6 y 4 y n2\")",
   "tareas_creadas": [],
   "cerrado": false
  },
@@ -208,7 +208,7 @@
     ]
    }
   },
-  "recordatorio": null,
+  "recordatorio": "13:00",
   "eleccion": null,
   "tareas_creadas": [],
   "cerrado": false
