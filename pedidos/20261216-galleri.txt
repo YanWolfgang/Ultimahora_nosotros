@@ -1,0 +1,7 @@
+buscar: blood sample tubes laboratory
+buscar: blood collection tube vacutainer
+buscar: FDA headquarters White Oak building
+buscar: Food and Drug Administration sign
+buscar: Illumina NovaSeq sequencer
+buscar: DNA sequencing laboratory
+buscar: blood test centrifuge
