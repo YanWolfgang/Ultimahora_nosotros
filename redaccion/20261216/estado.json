@@ -155,9 +155,13 @@
    }
   },
   "recordatorio": null,
-  "eleccion": null,
-  "tareas_creadas": [],
-  "cerrado": false
+  "eleccion": "L2 L3 L4 L7 N1 (Ian, 12:00: \"L2,L3,L4 y L7 N1\")",
+  "tareas_creadas": [
+   "1221598030730789",
+   "1221598009304130"
+  ],
+  "cerrado": true,
+  "nota": "Redactado a mano desde el chat del Proyecto a petición de Ian (12:20). No repetir."
  },
  "archivos_usados": []
 }
