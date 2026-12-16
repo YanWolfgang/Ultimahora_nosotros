@@ -1,7 +1,0 @@
-buscar: time clock punch office
-buscar: biometric fingerprint attendance
-buscar: Secretaría del Trabajo y Previsión Social México edificio
-buscar: reloj checador
-buscar: time clock employee fingerprint scanner
-buscar: oficinas Paseo de la Reforma Ciudad de México
-buscar: factory workers Mexico maquiladora
