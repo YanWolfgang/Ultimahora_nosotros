@@ -1,9 +1,0 @@
-buscar: FIFA World Cup Trophy
-buscar: Mexico national football team 2026
-buscar: Estadio Azteca 2026 interior
-buscar: Rafael Márquez 2026 OR 2024 entrenador
-buscar: FIFA headquarters Zurich
-buscar: Santiago Bernabéu stadium interior 2024
-buscar: Estadio Centenario Montevideo
-buscar: aficionados selección mexicana estadio bandera
-buscar: CONCACAF Gold Cup trophy
