@@ -1,0 +1,54 @@
+[
+  {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Data_Center_Fish_Eye_View_%28noirlab-racks-155%29.tiff/lossy-page1-1920px-Data_Center_Fish_Eye_View_%28noirlab-racks-155%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).tiff",
+    "autor": "International Gemini Observatory/NOIRLab/NSF/AURA/Manuel Paredes",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "descripcion": "NOIRLab's Information Systems Engineer Eduardo Toro is seen through the protection cells of on of the Data Center at the Gemini South telescope in Chile.",
+    "origen": "File:Data Center Fish Eye View (noirlab-racks-155).tiff",
+    "archivo": "01.jpg",
+    "ancho": 1920,
+    "alto": 1920,
+    "credito": "Foto: International Gemini Observatory/NOIRLab/NSF/AURA/Manuel Paredes / CC BY 4.0"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Data_Center_Fish_Eye_View_%28noirlab-racks-155%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg",
+    "autor": "International Gemini Observatory/NOIRLab/NSF/AURA/Manuel Paredes",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "descripcion": "NOIRLab's Information Systems Engineer Eduardo Toro is seen through the protection cells of on of the Data Center at the Gemini South telescope in Chile.",
+    "origen": "File:Data Center Fish Eye View (noirlab-racks-155).jpg",
+    "archivo": "02.jpg",
+    "ancho": 2160,
+    "alto": 2160,
+    "credito": "Foto: International Gemini Observatory/NOIRLab/NSF/AURA/Manuel Paredes / CC BY 4.0"
+  },
+  {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Racks_Amravati_Data_Center.jpg/3840px-Racks_Amravati_Data_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+    "autor": "PiDatacenters",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descripcion": "Data Storage Racks at Pi Data Centers",
+    "origen": "File:Racks Amravati Data Center.jpg",
+    "archivo": "03.jpg",
+    "ancho": 2160,
+    "alto": 1442,
+    "credito": "Foto: PiDatacenters / CC BY-SA 4.0"
+  },
+  {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/UPS_Power_Management_Module%2C_iDataPlex_racks_with_network_cabling_in_NERSC_data_center_%282%29.jpg/3840px-UPS_Power_Management_Module%2C_iDataPlex_racks_with_network_cabling_in_NERSC_data_center_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:UPS_Power_Management_Module,_iDataPlex_racks_with_network_cabling_in_NERSC_data_center_(2).jpg",
+    "autor": "D Coetzee",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "descripcion": "UPS Power Management Module, racks with network cabling in NERSC data center (2) With James Demmel at left. CC0 waiver: To the extent possible under law, I waive all copyright and related or neighboring rights to this work.",
+    "origen": "File:UPS Power Management Module, iDataPlex racks with network cabling in NERSC data center (2).jpg",
+    "archivo": "04.jpg",
+    "ancho": 2160,
+    "alto": 1436,
+    "credito": "Foto: D Coetzee / CC0"
+  }
+]
