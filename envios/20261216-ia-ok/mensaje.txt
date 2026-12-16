@@ -1,0 +1,31 @@
+✅ Publicada: 4 ESTADOS DE EU PIDEN FRENAR LA IA AVANZADA. Programada en IG y FB a las 10:06.
+
+⚠️ Tres cosas:
+1) Reuters, CNN, Axios y Excélsior hablan de cuatro estados; El Español suma a Luisiana y dice cinco. Usé cuatro.
+2) Anthropic es una de las demandadas y es la empresa que hace Claude, que redactó esta pieza. Tú decides si quieres aclararlo en la publicación.
+3) CRUZ AZUL ES BICAMPEÓN EN PENALES (domingo 13) sigue con ERROR en IG y FB en Metricool.
+
+COPY
+🇺🇸 Cuatro estados de Estados Unidos demandan a las grandes empresas de inteligencia artificial para frenar sus modelos más avanzados.
+
+Los fiscales de Rhode Island, Kentucky, Nuevo México y Nuevo Hampshire presentaron la demanda este miércoles 16 de diciembre ante el tribunal federal de distrito de Rhode Island. Va contra OpenAI, Anthropic, Google, Meta y SpaceX, entre otras, incluidas las chinas Alibaba y DeepSeek.
+
+Piden a un juez bloquear el desarrollo y lanzamiento de modelos de alto riesgo hasta que supervisores independientes verifiquen que son razonablemente seguros. También quieren que las empresas dediquen al menos 10% de su capacidad de cómputo a investigar la seguridad de la IA. No reclaman dinero.
+
+Los fiscales sostienen que se trata de una actividad anormalmente peligrosa y citan casos de hackeos y comportamiento engañoso. Las empresas no respondieron de inmediato a los pedidos de comentarios, según CNN.
+
+Por ahora no hay ningún freno: el tribunal debe decidir si concede la medida. La demanda apunta a modelos avanzados en desarrollo, no a los chatbots de uso cotidiano.
+
+Fuente: Reuters, CNN, Axios, Excélsior, El Español.
+#InteligenciaArtificial #IA #OpenAI #Google #EstadosUnidos #Noticias
+
+Fuentes:
+https://forbes.com.mx/cuatro-estados-de-eu-presentan-demandas-contra-gigantes-de-la-ia-y-solicitan-supervision-independiente/ (Reuters)
+https://es-us.noticias.yahoo.com/estados-demandan-empresas-inteligencia-artificial-133639476.html (CNN)
+https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai
+https://www.excelsior.com.mx/internacional/demandan-empresas-ia-para-frenar-modelos-que-pongan-riesgo-humanidad
+https://es-us.noticias.yahoo.com/estados-eeuu-enfrentan-openai-meta-143343303.html (El Español)
+
+Planner: https://app.metricool.com/planner/calendar?blogId=2974077&openWithPostUuid=391120814545060830
+
+Piezas del monitoreo hoy: 2 de 6. Ninguna portada abrió (piden un permiso); todo salió de búsquedas. Otra opción fuerte para hoy: las reglas del checador obligatorio, publicadas hoy en el DOF.
