@@ -1,9 +1,0 @@
-buscar: Congreso Ciudad de México fachada
-buscar: Asamblea Legislativa Distrito Federal
-buscar: Antigua Cámara de Diputados Donceles
-buscar: Roma Norte
-buscar: Torre Latinoamericana vista ciudad
-buscar: Mexico City skyline
-buscar: llaves casa
-buscar: keys in door lock
-buscar: Multifamiliar Miguel Alemán
