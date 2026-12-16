@@ -1,8 +1,0 @@
-buscar: Federal Building and Courthouse Providence Rhode Island
-buscar: data center server racks aisle
-buscar: Nvidia H100 GPU server
-buscar: Googleplex sign
-buscar: Pioneer Building San Francisco OpenAI
-buscar: Rhode Island State House Providence
-buscar: ChatGPT smartphone app logo
-buscar: red emergency stop button
