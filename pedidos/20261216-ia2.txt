@@ -1,0 +1,7 @@
+buscar: server room
+buscar: data center racks
+buscar: CERN computer centre servers
+buscar: Providence courthouse Kennedy Plaza
+buscar: OpenAI ChatGPT
+buscar: emergency stop button
+buscar: supercomputer
