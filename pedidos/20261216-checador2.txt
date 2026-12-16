@@ -1,0 +1,10 @@
+buscar: time clock
+buscar: punch clock
+buscar: Stechuhr
+buscar: fingerprint reader
+buscar: biometric time attendance
+buscar: Secretaría del Trabajo y Previsión Social
+buscar: Mexico City office buildings Reforma
+buscar: Mexico factory workers
+buscar: tiendita abarrotes México
+buscar: Diario Oficial de la Federación
