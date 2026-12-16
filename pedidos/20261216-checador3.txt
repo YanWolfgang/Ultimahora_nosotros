@@ -1,0 +1,7 @@
+buscar: "Paseo de la Reforma" skyscrapers
+buscar: Torre Mayor Reforma
+buscar: "time clock" employees
+buscar: tienda abarrotes
+buscar: maquiladora
+buscar: Secretaría del Trabajo
+buscar: Bundy clock
