@@ -1,0 +1,69 @@
+{
+ "fecha": "20261216",
+ "dia": "miércoles",
+ "bloques_hoy": [
+  "A",
+  "C"
+ ],
+ "A": {
+  "menu_enviado": "07:59",
+  "opciones": {
+   "1": {
+    "tema": "EU prepara arancel por sobreproducción",
+    "fuentes": [
+     "https://www.elfinanciero.com.mx/economia/2026/12/15/eu-prepara-otro-arancel-a-mexico-por-sobreproduccion-que-reclama-washington-al-gobierno-mexicano/",
+     "https://www.razon.com.mx/negocios/2026/12/15/ustr-prepara-arancel-contra-mexico-por-exceso-de-capacidad-manufacturera/",
+     "https://www.cronica.com.mx/negocios/2026/12/15/otro-enojo-de-trump-que-es-la-sobreproduccion-de-mexico-y-por-que-eu-amenaza-con-un-nuevo-arancel/"
+    ],
+    "estrella": true
+   },
+   "2": {
+    "tema": "ONU sin sucesor de Guterres",
+    "fuentes": [
+     "https://www.biobiochile.cl/noticias/internacional/mundo/2026/12/15/por-primera-vez-en-la-historia-la-onu-podria-quedarse-sin-un-secretario-general-al-mando.shtml",
+     "https://elindependiente.com/internacional/2026/12/16/onu-vacio-institucional-nuevo-secretario-general-dos-semanas",
+     "https://www.noticiasdenavarra.com/mundo/2026/12/12/onu-asoma-vacio-precedentes-falta-guterres-11848956.html"
+    ],
+    "estrella": true
+   },
+   "3": {
+    "tema": "Juicio político y licencia de Samuel García",
+    "fuentes": [
+     "https://abcnoticias.mx/local/2026/12/15/corte-rechaza-suspender-juicio-politico-a-samuel-garcia-y-abre-paso-al-congreso-de-nl-298646.html",
+     "https://abcnoticias.mx/local/2026/12/15/congreso-prepara-solicitud-para-que-samuel-garcia-deje-el-cargo-298593.html",
+     "https://tribuna.com.mx/mexico/2026/12/15/crece-la-presion-politica-en-nuevo-leon-congreso-alista-solicitud-de-licencia-para-samuel-garcia_736928/"
+    ]
+   },
+   "4": {
+    "tema": "UIF bloquea a 16 personas y empresas",
+    "fuentes": [
+     "https://politica.expansion.mx/mexico/2026/12/15/uif-bloqueo-16-personas-empresas-irregularidades-asf",
+     "https://www.razon.com.mx/mexico/2026/12/16/uif-suma-otros-9-bloqueos-ya-son-16-incluyen-a-nl-sinaloa-y-unam/"
+    ]
+   },
+   "5": {
+    "tema": "INEGI: 35 millones sin servicios de salud",
+    "fuentes": [
+     "https://mvsnoticias.com/nacional/2026/12/14/revela-inegi-que-273-de-la-poblacion-carece-de-servicios-de-salud-756883.html",
+     "https://unotv.com/nacional/el-27-3-de-la-poblacion-carece-de-afiliacion-a-servicios-de-salud-en-mexico-oaxaca-chiapas-y-guerrero-con-mayor-rezago-social"
+    ]
+   },
+   "6": {
+    "tema": "Acuerdo UE-India",
+    "fuentes": [
+     "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal",
+     "https://herqles.com/2026/12/16/india-ue-firman-acuerdo-libre-comercio"
+    ]
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ },
+ "C": {
+  "menu_enviado": null,
+  "cerrado": false
+ },
+ "archivos_usados": []
+}
