@@ -1,0 +1,6 @@
+buscar: Canadian money
+buscar: Canadian twenty dollar bill
+buscar: Canada banknotes
+buscar: hundred dollar bills wallet
+buscar: data center servers
+buscar: payment terminal card
