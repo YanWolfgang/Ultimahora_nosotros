@@ -56,9 +56,13 @@
    }
   },
   "recordatorio": null,
-  "eleccion": null,
-  "tareas_creadas": [],
-  "cerrado": false
+  "eleccion": "2 6 (Ian, 08:02: \"2 y 6\")",
+  "tareas_creadas": [
+   "1221632722124404",
+   "1221632711201537"
+  ],
+  "cerrado": true,
+  "pendiente": "P1_VETO EPSTEIN (1221632722124404): en la vuelta de las 9:57 buscar el resultado de la votación de la Cámara de EU (programada 9:15 CDMX) para anular el veto. Si ya hay resultado con dos medios, actualizar SLIDE 4 y los copys del ticket (solo si Fer no lo ha movido; si ya lo movió, avisar en vez de editar) y avisar a Ian por Telegram. Luego borrar este pendiente."
  },
  "C": {
   "menu_enviado": null,
