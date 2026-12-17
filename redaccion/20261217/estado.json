@@ -1,0 +1,72 @@
+{
+ "fecha": "20261217",
+ "dia": "jueves",
+ "bloques_hoy": [
+  "A",
+  "C"
+ ],
+ "A": {
+  "menu_enviado": "08:02",
+  "opciones": {
+   "1": {
+    "tema": "Adrián de la Garza, licencia para buscar gubernatura (desde 19-dic, hasta 100 días; César Garza encargado)",
+    "fuentes": [
+     "https://www.unotv.com/estados/nuevo-leon/adrian-de-la-garza-pide-licencia-monterrey-busca-gubernatura-nuevo-leon/",
+     "https://www.jornada.com.mx/2026/12/17/estados/025n2est?partner=rss",
+     "https://www.publimetro.com.mx/nuevo-leon/2026/12/16/cabildo-de-monterrey-aprueba-licencia-temporal-al-alcalde-adrian-de-la-garza/"
+    ],
+    "estrella": true
+   },
+   "2": {
+    "tema": "Trump veta ley de archivos Epstein; Congreso busca anular el veto",
+    "fuentes": [
+     "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-trump-veta-la-ley-que-obligaba-a-liberar-mas-archivos-de-epstein-minutos-antes-de-que-venciera-el-plazo-la-camara-votara-para-anularlo-3609955",
+     "https://infobae.com/america/agencias/2026/12/17/congreso-de-eeuu-votara-para-intentar-anular-el-veto-de-trump-a-ley-sobre-archivos-epstein",
+     "https://sinembargo.mx/4922296/trump-veta-ley-para-revelar-mas-archivos-epstein-congreso-busca-anular-su-decision"
+    ],
+    "estrella": true
+   },
+   "3": {
+    "tema": "CPI ordena arresto de Hernández Dala y Granko Arteaga",
+    "fuentes": [
+     "https://www.swissinfo.ch/spa/la-cpi-emiti%C3%B3-dos-ordenes-de-arresto-contra-mandos-militares-por-cr%C3%ADmenes-en-venezuela/92559697",
+     "https://laestrella.com.pa/mundo/america/granko-y-hernandez-dala-corte-penal-internacional-revela-ordenes-de-arresto-por-torturas-y-violencia-sexual-OP28053287"
+    ]
+   },
+   "4": {
+    "tema": "Maduro ante la jueza Analisa Torres, inmunidad",
+    "fuentes": [
+     "https://www.infobae.com/estados-unidos/2026/12/17/el-ex-dictador-nicolas-maduro-comparece-ante-una-nueva-jueza-en-nueva-york-para-reclamar-inmunidad-y-desestimar-los-cargos-en-su-contra/",
+     "https://www.eltiempo.com/mundo/eeuu-y-canada/nicolas-maduro-y-cilia-flores-volveran-a-comparecer-este-17-de-diciembre-ante-tribunal-de-nueva-york-estudiaran-pedido-para-desestimar-cargos-3609981"
+    ]
+   },
+   "5": {
+    "tema": "Gobierno de NL adelanta vacaciones (16-dic a 5-ene)",
+    "fuentes": [
+     "https://abcnoticias.mx/local/2026/12/16/gobierno-estatal-adelanta-vacaciones-tras-aprobacion-de-presupuesto-y-polemica-con-la-asf-298770.html",
+     "https://www.elfinanciero.com.mx/estados/2026/12/17/nuevo-leon-baja-la-cortina-samuel-garcia-adelanta-vacaciones-del-gobierno-en-medio-de-investigacion/"
+    ]
+   },
+   "6": {
+    "tema": "Nuevo mamífero terrestre en Colorado",
+    "fuentes": [
+     "https://www.infobae.com/america/ciencia-america/2026/12/16/descubren-una-nueva-especie-de-mamifero-terrestre-en-estados-unidos-tras-mas-de-80-anos-mide-menos-de-ocho-centimetros/",
+     "https://phys.org/news/2026-12-mammal-decades-colorado-mountains.html"
+    ]
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ },
+ "C": {
+  "menu_enviado": null,
+  "opciones": {},
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ },
+ "archivos_usados": []
+}
