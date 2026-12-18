@@ -64,7 +64,10 @@
   "pendiente_actualizar": {
    "gid": "1221664545642900",
    "que": "P2_LUIGI MANGIONE se escribió antes de la sentencia (audiencia 10:00 hora de México, puede durar varias horas). En cada vuelta desde las 10:57 buscar el resultado con WebSearch; con dos medios que lo confirmen, actualizar SLIDES 1 a 3, COPY LARGO, COPY CORTO y la NOTA del ticket, avisar a Ian por Telegram y poner hecho=true. Si en la vuelta de 14:57 no hay resultado, avisarle.",
-   "hecho": false
+   "hecho": false,
+   "bitacora": [
+    "1059: sin sentencia aún (CBS act. 10:57 MX, Yahoo, Telemundo). Fer ya cerró el ticket (sección Enviado a la parrilla) y está programado en Metricool a las 14:00 con el texto previo (ids 474727854, 474727862, 474727875, 474727880). Se avisó a Ian por Telegram; no repetir ese aviso, solo avisar cuando haya resultado. Fer editó las notas del ticket: partir de su versión. No modificar Metricool."
+   ]
   }
  },
  "archivos_usados": []
