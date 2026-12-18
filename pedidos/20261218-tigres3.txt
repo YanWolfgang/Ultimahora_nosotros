@@ -1,0 +1,5 @@
+buscar: Palacio Nacional México
+buscar: Palacio Nacional Zócalo
+buscar: Mexico City National Palace
+buscar: Hohner accordion
+buscar: acordeón diatónico
