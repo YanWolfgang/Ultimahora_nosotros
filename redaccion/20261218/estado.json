@@ -66,7 +66,8 @@
    "que": "P2_LUIGI MANGIONE se escribió antes de la sentencia (audiencia 10:00 hora de México, puede durar varias horas). En cada vuelta desde las 10:57 buscar el resultado con WebSearch; con dos medios que lo confirmen, actualizar SLIDES 1 a 3, COPY LARGO, COPY CORTO y la NOTA del ticket, avisar a Ian por Telegram y poner hecho=true. Si en la vuelta de 14:57 no hay resultado, avisarle.",
    "hecho": false,
    "bitacora": [
-    "1059: sin sentencia aún (CBS act. 10:57 MX, Yahoo, Telemundo). Fer ya cerró el ticket (sección Enviado a la parrilla) y está programado en Metricool a las 14:00 con el texto previo (ids 474727854, 474727862, 474727875, 474727880). Se avisó a Ian por Telegram; no repetir ese aviso, solo avisar cuando haya resultado. Fer editó las notas del ticket: partir de su versión. No modificar Metricool."
+    "1059: sin sentencia aún (CBS act. 10:57 MX, Yahoo, Telemundo). Fer ya cerró el ticket (sección Enviado a la parrilla) y está programado en Metricool a las 14:00 con el texto previo (ids 474727854, 474727862, 474727875, 474727880). Se avisó a Ian por Telegram; no repetir ese aviso, solo avisar cuando haya resultado. Fer editó las notas del ticket: partir de su versión. No modificar Metricool.",
+    "1157: audiencia en curso (inició 10:00 MX; Notiulti 11:20 MX), sin sentencia confirmada por dos medios (Yahoo/AP, Fox, ABC7 en copias previas). JQJO titula 'Mangione sentenciado' pero no se pudo abrir: no cuenta como confirmación. Ian no ha contestado el aviso de 10:59. No se mandó nada a Telegram ni se tocó el ticket. La vuelta de 12:57 es la última antes de la publicación de las 14:00."
    ]
   }
  },
