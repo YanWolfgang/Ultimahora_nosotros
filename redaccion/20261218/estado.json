@@ -55,9 +55,17 @@
    }
   },
   "recordatorio": null,
-  "eleccion": null,
-  "tareas_creadas": [],
-  "cerrado": false
+  "eleccion": "1 4 (Ian, 08:01: \"1 y 4\")",
+  "tareas_creadas": [
+   "1221664629054014",
+   "1221664545642900"
+  ],
+  "cerrado": true,
+  "pendiente_actualizar": {
+   "gid": "1221664545642900",
+   "que": "P2_LUIGI MANGIONE se escribió antes de la sentencia (audiencia 10:00 hora de México, puede durar varias horas). En cada vuelta desde las 10:57 buscar el resultado con WebSearch; con dos medios que lo confirmen, actualizar SLIDES 1 a 3, COPY LARGO, COPY CORTO y la NOTA del ticket, avisar a Ian por Telegram y poner hecho=true. Si en la vuelta de 14:57 no hay resultado, avisarle.",
+   "hecho": false
+  }
  },
  "archivos_usados": []
 }
