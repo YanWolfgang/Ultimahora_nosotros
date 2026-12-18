@@ -1,0 +1,63 @@
+{
+ "fecha": "20261218",
+ "dia": "viernes",
+ "bloques_hoy": [
+  "A"
+ ],
+ "A": {
+  "menu_enviado": "08:00",
+  "opciones": {
+   "1": {
+    "tema": "Censo EU: migración neta negativa, crecimiento 0.15%",
+    "fuentes": [
+     "https://www.france24.com/es/minuto-a-minuto/20261218-eeuu-pierde-m%C3%A1s-migrantes-de-los-que-recibe-y-su-poblaci%C3%B3n-apenas-crece",
+     "https://forbes.com.mx/crecimiento-poblacional-de-eu-se-desacelera-en-un-cambio-historico-en-medio-de-ofensiva-migratoria-de-trump/",
+     "https://www.infobae.com/estados-unidos/2026/12/17/el-censo-confirma-que-la-poblacion-de-estados-unidos-crecio-a-su-menor-ritmo-historico-con-mas-emigrantes-que-inmigrantes/"
+    ],
+    "estrella": true
+   },
+   "2": {
+    "tema": "Samsung deja de fabricar hornos en Tijuana",
+    "fuentes": [
+     "https://expansion.mx/tecnologia/2026/12/15/samsung-dejara-fabricar-hornos-tijuana-produccion-televisores",
+     "https://www.elfinanciero.com.mx/empresas/2026/12/17/samsung-reduce-produccion-en-mexico-que-paso/"
+    ],
+    "estrella": true
+   },
+   "3": {
+    "tema": "Samuel García afirma que obtuvo suspensión contra bloqueo de cuentas (no mostró el documento completo)",
+    "fuentes": [
+     "https://www.unotv.com/estados/nuevo-leon/samuel-garcia-presume-amparo-para-descongelar-sus-cuentas-bancarias/",
+     "https://www.jornada.com.mx/2026/12/18/politica/005n3pol?partner=rss",
+     "https://www.elfinanciero.com.mx/estados/2026/12/18/samuel-garcia-le-pone-freno-al-bloqueo-de-sus-cuentas-gana-suspension-judicial/"
+    ]
+   },
+   "4": {
+    "tema": "Sentencia federal de Luigi Mangione (hoy; buscar resultado)",
+    "fuentes": [
+     "https://www.infobae.com/estados-unidos/2026/12/18/luigi-mangione-enfrenta-una-posible-cadena-perpetua-por-el-asesinato-del-director-ejecutivo-de-unitedhealthcare-en-nueva-york/",
+     "https://www.eluniversal.com.mx/mundo/luigi-mangione-espera-sentencia-por-asesinato-del-ceo-de-unitedhealthcare-familia-de-la-victima-y-fiscalia-piden-cadena-perpetua/"
+    ]
+   },
+   "5": {
+    "tema": "Banxico mantiene tasa en 6.25%",
+    "fuentes": [
+     "https://expansion.mx/economia/2026/12/17/banxico-mantiene-tasa-interes-6-25-ultimo-anuncio-2026",
+     "https://www.excelsior.com.mx/finanzas/banxico-mantiene-tasa-interes-6-25-votacion-dividida-heath-voto-por-subirla"
+    ]
+   },
+   "6": {
+    "tema": "Funeral del cacique Raoni",
+    "fuentes": [
+     "https://www.france24.com/es/minuto-a-minuto/20261217-se-convertir%C3%A1-en-bosque-los-kayap%C3%B3-entierran-a-raoni-en-la-amazon%C3%ADa-brasile%C3%B1a",
+     "https://www.eltiempo.com/mundo/latinoamerica/la-amazonia-se-despide-en-emotivo-funeral-de-raoni-metuktire-reconocido-lider-indigena-y-defensor-de-la-selva-lula-decreta-3-dias-de-luto-en-brasil-3609884"
+    ]
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ },
+ "archivos_usados": []
+}
