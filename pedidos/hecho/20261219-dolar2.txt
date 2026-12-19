@@ -1,4 +1,0 @@
-buscar: hundred dollar bills money
-buscar: billetes mexicanos pesos
-buscar: Banco de México edificio
-buscar: Nihon Ginko Bank of Japan building Tokyo

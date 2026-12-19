@@ -1,8 +1,0 @@
-buscar: Mexican peso banknotes
-buscar: US dollar banknotes 100 dollar bills
-buscar: Banco de México building Mexico City
-buscar: casa de cambio México
-buscar: Bank of Japan headquarters building
-buscar: Federal Reserve Marriner Eccles building
-buscar: Mexican peso coins
-buscar: billete 500 pesos México
