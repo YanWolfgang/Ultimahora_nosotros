@@ -1,9 +1,0 @@
-buscar: United Nations headquarters
-buscar: UN headquarters flags
-buscar: UN Security Council chamber
-buscar: UN Security Council
-buscar: UN General Assembly hall
-buscar: António Guterres
-buscar: U Thant
-buscar: Rebeca Grynspan
-buscar: United Nations flag
