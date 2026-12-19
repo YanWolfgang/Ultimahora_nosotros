@@ -1,0 +1,3 @@
+buscar: Giants cap baseball
+buscar: Dodgers cap
+buscar: San Francisco Giants game
