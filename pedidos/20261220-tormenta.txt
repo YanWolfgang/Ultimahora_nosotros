@@ -1,0 +1,8 @@
+buscar: airplane snow airport LaGuardia
+buscar: aircraft deicing snow airport
+buscar: winter storm satellite United States NOAA
+buscar: airport departure board cancelled flights
+buscar: snow highway traffic Minnesota interstate
+buscar: New York rain storm skyline
+buscar: Minneapolis snowstorm
+buscar: airport terminal Christmas tree United States
