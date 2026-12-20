@@ -1,7 +1,103 @@
 {
-  "fecha": "20261220",
-  "dia": "domingo",
-  "bloques": {
-    "C": {"menu_enviado": null, "opciones": [], "recordatorio": null, "eleccion": null, "tareas_creadas": [], "cerrado": false}
-  }
+ "fecha": "20261220",
+ "dia": "domingo",
+ "bloques_hoy": [
+  "C"
+ ],
+ "C": {
+  "menu_enviado": "11:59",
+  "opciones": {
+   "L1": {
+    "tema": "Ucrania ataca puente de Crimea",
+    "fuentes": [
+     "https://es.euronews.com/2026/12/20/ucrania-lanza-un-nuevo-ataque-contra-el-puente-de-crimea-segun-rusia",
+     "https://es-us.noticias.yahoo.com/ucrania-ataca-puente-crimea-200-065411118.html"
+    ],
+    "estrella": true
+   },
+   "L2": {
+    "tema": "Sheinbaum decreto tierras Pueblo Yaqui",
+    "fuentes": [
+     "https://mexiquensedigital.com/noticias/sheinbaum-firma-decreto-para-devolver-tierras-a-pueblo-yaqui-en-sonora/15_20261220003955_30335",
+     "https://www.elimparcial.com/mexico/2026/12/19/claudia-sheinbaum-visita-hoy-sonora-para-dar-seguimiento-en-potam-a-la-restitucion-de-tierras-al-pueblo-yaqui-y-reunirse-con-directores-de-hospitales-del-imss-bienestar/"
+    ],
+    "estrella": true
+   },
+   "L3": {
+    "tema": "Adrian de la Garza se registra en el PAN",
+    "fuentes": [
+     "https://www.infobae.com/mexico/2026/12/20/adrian-de-la-garza-acude-al-pan-para-registrarse-como-precandidato-a-la-gubernatura-de-nuevo-leon/"
+    ],
+    "estrella": true
+   },
+   "L4": {
+    "tema": "Trump desclasificara informe de supuesto fraude electoral",
+    "fuentes": [
+     "https://www.prensalibre.com/internacional/trump-anuncia-que-desclasificara-un-informe-sobre-supuesto-fraude-electoral-en-ee-uu-que-se-sabe/",
+     "https://www.semana.com/mundo/noticias-estados-unidos/articulo/trump-revela-informe-sobre-fraude-electoral-e-injerencia-extranjera-que-desclasificara-en-el-momento-oportuno/202639/"
+    ],
+    "estrella": true
+   },
+   "L5": {
+    "tema": "Samuel Garcia: juez no ordena desbloqueo",
+    "fuentes": [
+     "https://www.debate.com.mx/monterrey/desmienten-fallo-a-samuel-garcia-juez-no-ordena-desbloqueo-de-cuentas-20261218-0155.html",
+     "https://mvsnoticias.com/nacional/2026/12/18/ordena-juez-a-asf-y-uif-dar-acceso-a-expedientes-a-samuel-garcia-757399.html"
+    ],
+    "estrella": false
+   },
+   "L6": {
+    "tema": "Mina Chinakuri, India",
+    "fuentes": [
+     "https://www.infobae.com/america/agencias/2026/12/19/rescatistas-alcanzan-la-zona-de-la-mina-india-donde-se-cree-que-mas-de-20-siguen-atrapados/",
+     "https://www.democrata.es/internacional/tres-personas-se-entregan-por-la-explosion-de-una-mina-en-india-con-42-mineros-muertos/"
+    ],
+    "estrella": false
+   },
+   "L7": {
+    "tema": "Captura de El Peludo en BC (falta segunda fuente)",
+    "fuentes": [
+     "https://tribuna.com.mx/seguridad/2026/12/19/persecucion-en-baja-california-termina-con-captura-de-el-peludo-jefe-de-plaza-de-los-chapitos_738108/"
+    ],
+    "estrella": false
+   },
+   "L8": {
+    "tema": "Rio atmosferico, nieve y heladas NL",
+    "fuentes": [
+     "https://abcnoticias.mx/local/2026/12/20/clima-en-nuevo-leon-hoy-domingo-20-de-diciembre-lluvias-y-nieve-299061.html"
+    ],
+    "estrella": false
+   },
+   "N1": {
+    "tema": "Maradona: veredicto martes 22-dic",
+    "fuentes": [
+     "https://www.losandes.com.ar/sociedad/caso-maradona-los-jueces-absolvieron-un-medico-y-el-22-diciembre-se-conocera-el-veredicto-n6011395",
+     "https://www.ellitoral.com/sucesos/juicio-maradona-muerte-diego-maradona-veredicto-juicio-maradona-leopoldo-luque-agustina-cosachov-nancy-forlini-tribunal-oral-san-isidro_0_pJYsIALxUS.html",
+     "https://www.elonce.com/sociedad/juicio-por-la-muerte-de-maradona-la-hora-del-veredicto-de-este-martes-y-las-penas-que-podrian-recibir.htm"
+    ],
+    "estrella": true
+   },
+   "N2": {
+    "tema": "Gusano barrenador, cierre de ano ganadero",
+    "fuentes": [
+     "https://www.infobae.com/mexico/2026/12/20/sonora-eleva-a-750-cabezas-diarias-el-envio-de-ganado-a-eeuu-tras-superar-el-cierre-por-gusano-barrenador/",
+     "https://www.elimparcial.com/mexico/2026/07/25/eeuu-reabrira-en-agosto-la-frontera-al-ganado-mexicano-tras-cierres-por-el-gusano-barrenador-que-mantuvieron-la-incertidumbre-durante-mas-de-un-ano/"
+    ],
+    "estrella": false
+   },
+   "N3": {
+    "tema": "Cuentas de Samuel Garcia a fondo",
+    "fuentes": [
+     "https://elfinanciero.com.mx/estados/2026/12/18/samuel-garcia-le-pone-freno-al-bloqueo-de-sus-cuentas-gana-suspension-judicial",
+     "https://mvsnoticias.com/nacional/2026/12/18/ordena-juez-a-asf-y-uif-dar-acceso-a-expedientes-a-samuel-garcia-757399.html"
+    ],
+    "estrella": false
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ },
+ "archivos_usados": []
 }
