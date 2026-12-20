@@ -1,0 +1,9 @@
+buscar: aircraft deicing
+buscar: LaGuardia Airport snow
+buscar: airplane snow runway
+buscar: departure board airport cancelled
+buscar: interstate highway snow
+buscar: Manhattan rain
+buscar: Minneapolis snow
+buscar: O'Hare snow
+buscar: airport terminal United States
