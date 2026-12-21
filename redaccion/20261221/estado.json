@@ -1,0 +1,23 @@
+{
+ "fecha": "20261221",
+ "dia": "lunes",
+ "bloques_hoy": ["A", "B", "C"],
+ "A": {
+  "menu_enviado": "08:01",
+  "opciones": {
+   "1": {"tema": "Dron ataca petroleros en Basora, Iran reporta explosiones en Ormuz", "fuentes": ["https://es.euronews.com/2026/12/20/un-dron-detiene-el-bombeo-de-crudo-en-basora-e-iran-reporta-explosiones-de-petroleros-en-o", "https://www.fracran.com.ar/noticias/2026-12-20-resumen-informativo-mundo-20-12"], "estrella": true},
+   "2": {"tema": "Protesta masiva de Hezbola contra su desarme, tiroteo 2 muertos", "fuentes": ["https://es.euronews.com/2026/12/20/un-tiroteo-deja-2-muertos-tras-una-protesta-masiva-de-hezbola-contra-su-desarme-en-el-cent"], "estrella": true},
+   "3": {"tema": "Brote de ebola en Congo, OMS pide treguas", "fuentes": ["https://es.euronews.com/2026/12/20/efe-oms-pide-treguas-congo-tras-triplicarse-muertes-peor-brote-ebola-pais"], "estrella": false},
+   "4": {"tema": "Protestas en Tel Aviv contra gobierno Eisenkot, 29 policias heridos", "fuentes": ["https://es.euronews.com/2026/12/20/al-menos-29-policias-resultan-heridos-en-tel-aviv-en-protestas-contra-el-gobierno-israeli"], "estrella": false},
+   "5": {"tema": "EU cree que Rusia esta detras de explosion en fabrica serbia", "fuentes": ["https://es.euronews.com/2026/12/20/la-inteligencia-de-eeuu-cree-que-rusia-esta-detras-de-la-mortal-explosion-en-fabrica-serbi"], "estrella": false},
+   "6": {"tema": "Adrian de la Garza precandidato PAN gubernatura NL", "fuentes": ["https://www.infobae.com/mexico/2026/12/20/adrian-de-la-garza-acude-al-pan-para-registrarse-como-precandidato-a-la-gubernatura-de-nuevo-leon/"], "estrella": false}
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ },
+ "B": {"menu_enviado": null, "cerrado": false},
+ "C": {"menu_enviado": null, "cerrado": false},
+ "archivos_usados": []
+}
