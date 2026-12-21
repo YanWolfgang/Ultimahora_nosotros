@@ -62,7 +62,54 @@
   "cerrado": true
  },
  "B": {
-  "menu_enviado": null,
+  "menu_enviado": "10:00",
+  "opciones": {
+   "1": {
+    "tema": "Acolman, el pueblo donde nacieron las posadas y la piñata",
+    "fuentes": [
+     "https://www.mexicodesconocido.com.mx/historia-de-las-pinatas-navidenas-en-mexico.html",
+     "https://www.eluniversal.com.mx/nacion/acolman-cuna-de-las-pinatas",
+     "https://politica.expansion.mx/mexico/2021/12/15/historia-de-las-pinatas-posadas"
+    ],
+    "estrella": true
+   },
+   "2": {
+    "tema": "Apolo 8: la Nochebuena de 1968 y la foto Salida de la Tierra",
+    "fuentes": [
+     "https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world",
+     "https://www.esa.int/ESA_Multimedia/Images/2018/12/Earthrise",
+     "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2023/12/24/la-navidad-lunar-que-salvo-a-la-tierra-de-la-destruccion.shtml"
+    ],
+    "estrella": true
+   },
+   "3": {
+    "tema": "Paso Dyatlov: nueve excursionistas muertos y un misterio de 1959",
+    "fuentes": [
+     "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
+     "https://www.livescience.com/dyatlov-pass-incident-slab-avalanche-hypothesis.html",
+     "https://www.history.com/news/dyatlov-pass-incident-soviet-hiker-death-mystery"
+    ]
+   },
+   "4": {
+    "tema": "Zona del Silencio en Durango: mito, cohete caído y realidad",
+    "fuentes": [
+     "https://www.mexicodesconocido.com.mx/zona-del-silencio-mapimi.html",
+     "https://www.elsiglodetorreon.com.mx/noticia/2021/mitos-y-leyendas-de-la-zona-del-silencio.html",
+     "https://www.eluniversal.com.mx/destinos/que-hacer-en-la-zona-del-silencio/"
+    ]
+   },
+   "5": {
+    "tema": "¿Coca-Cola vistió de rojo a Santa Claus? El mito explicado",
+    "fuentes": [
+     "https://www.coca-cola.com/es/es/about-us/faq/papa-noel-viste-de-rojo-gracias-a-coca-cola",
+     "https://snopes.com/cokelore/santa.asp",
+     "https://www.biobiochile.cl/noticias/servicios/explicado/2024/12/23/amp/es-cierto-que-coca-cola-dio-el-color-rojo-al-viejito-pascuero-este-es-el-origen-de-su-imagen-clasica.shtml"
+    ]
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
   "cerrado": false
  },
  "C": {
