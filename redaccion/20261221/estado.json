@@ -108,9 +108,12 @@
    }
   },
   "recordatorio": null,
-  "eleccion": null,
-  "tareas_creadas": [],
-  "cerrado": false
+  "eleccion": "5 2 (Ian 09:59: \"5 y 2\")",
+  "tareas_creadas": [
+   "1221733465462496",
+   "1221733274353403"
+  ],
+  "cerrado": true
  },
  "C": {
   "menu_enviado": null,
