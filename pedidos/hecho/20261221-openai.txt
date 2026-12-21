@@ -1,6 +1,0 @@
-buscar: OpenAI headquarters Pioneer Building San Francisco
-buscar: OpenAI office
-buscar: silicon wafer integrated circuits
-buscar: microchip die macro
-buscar: wedding rings
-buscar: data center server racks
