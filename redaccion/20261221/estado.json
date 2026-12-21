@@ -116,7 +116,88 @@
   "cerrado": true
  },
  "C": {
-  "menu_enviado": null,
+  "menu_enviado": "11:59",
+  "opciones": {
+   "L1": {
+    "tema": "SpaceX intenta atrapar propulsor y nave Starship vuelo 16",
+    "fuentes": [
+     "https://infobae.com/america/agencias/2026/12/21/lunes-21-de-diciembre-de-2026-0800-gmt",
+     "https://aerospaceglobalnews.com/news/spacex-targets-double-starship-catch-flight-16/"
+    ],
+    "estrella": true
+   },
+   "L2": {
+    "tema": "Anthropic entra al Nasdaq-100",
+    "fuentes": [
+     "https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review",
+     "https://www.larepublica.co/globoeconomia/anthropic-se-unira-al-nasdaq-100-en-la-revision-del-indice-como-parte-de-su-reestructuracion-4540481"
+    ],
+    "estrella": true
+   },
+   "L3": {
+    "tema": "Ecuador 19 muertos lluvias San Vicente Manabi",
+    "fuentes": [
+     "https://es.euronews.com/2026/12/21/san-vicente-localidad-costera-de-ecuador-eleva-a-19-los-muertos-por-el-nino"
+    ],
+    "estrella": true
+   },
+   "L4": {
+    "tema": "Monterrey Navidad helada minimas 5 C",
+    "fuentes": [
+     "https://heraldodemexico.com.mx/nacional/2026/12/16/monterrey-espera-una-navidad-helada-con-minimas-de-5-c-asi-estara-el-clima-los-dias-previos-2933597.html",
+     "https://abcnoticias.mx/local/2026/12/20/ponen-en-marcha-operativo-por-lluvias-en-monterrey-y-area-metropolitana-299071.html"
+    ],
+    "estrella": true
+   },
+   "L5": {
+    "tema": "Mananera Nayarit casos Ney Gonzalez y Roberto Sandoval",
+    "fuentes": [
+     "https://www.eluniversal.com.mx/nacion/la-mananera-de-sheinbaum-21-de-diciembre-minuto-a-minuto/",
+     "https://tribunadelabahia.com.mx/ney-gonzalez-roberto-sandoval-mananera-sheinbaum-nayarit/"
+    ]
+   },
+   "L6": {
+    "tema": "Filipinas Sotto vicepresidente tras destitucion de Sara Duterte",
+    "fuentes": [
+     "https://infobae.com/america/agencias/2026/12/21/lunes-21-de-diciembre-de-2026-0800-gmt"
+    ]
+   },
+   "L7": {
+    "tema": "Serbia detiene a exprimer ministro Vucevic",
+    "fuentes": [
+     "https://es.euronews.com/2026/12/21/detienen-al-ex-primer-ministro-serbio-milos-vucevic-por-un-caso-de-corrupcion"
+    ]
+   },
+   "L8": {
+    "tema": "Polonia y Letonia red rusa incendiar ayuda Ucrania",
+    "fuentes": [
+     "https://es.euronews.com/2026/12/21/polonia-letonia-desarticulan-red-vinculada-rusia-planeaba-incendiar-ayuda-militar-ucrania"
+    ]
+   },
+   "N1": {
+    "tema": "Carrera por Nuevo Leon 2027 registros MC PAN Morena",
+    "fuentes": [
+     "https://politica.expansion.mx/mexico/2026/12/13/elecciones-nuevo-leon-2027",
+     "https://www.milenio.com/politica/pan-registra-aspirantes-gubernatura-alcaldias-nuevo-leon-2027"
+    ],
+    "estrella": true
+   },
+   "N2": {
+    "tema": "EU nombres quesos y vinos italianos genericos",
+    "fuentes": [
+     "https://es.euronews.com/2026/12/21/congreso-eeuu-aprueba-usar-nombres-quesos-vinos-italianos-como-marcas-genericas"
+    ]
+   },
+   "N3": {
+    "tema": "Tregua navidena Rusia Ucrania",
+    "fuentes": [
+     "https://es.euronews.com/2026/12/21/suspenden-el-trafico-en-el-puente-de-crimea-tras-un-nuevo-ataque-masivo-ucraniano-con-dron"
+    ]
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
   "cerrado": false
  },
  "archivos_usados": []
