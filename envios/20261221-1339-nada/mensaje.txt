@@ -1,0 +1,16 @@
+⚪ Sin noticia (vuelta 13:39 h): no se publicó nada.
+
+Motivo principal: por cuarta vuelta seguida no se pudo leer ninguna página web. Las lecturas (WebFetch) siguen bloqueadas por un permiso sin aprobar, y la búsqueda web solo devuelve títulos sueltos, sin texto verificable. Sin leer dos medios no se puede verificar nada.
+
+Portadas que no se pudieron leer: Infobae México, Milenio, El Financiero, Expansión, Reuters y AP en español. Ninguna se leyó.
+
+Temas que asomaron en la búsqueda (solo títulos) y se descartaban o no se pudieron verificar:
+- Frente frío 14 y segunda tormenta invernal en México: sin texto para verificar zonas ni cifras.
+- Mañanera de Sheinbaum (Cuba, restitución de bienes): sin texto para verificar.
+- Reporte de sismos del día: rutina, no pasa el filtro de WhatsApp.
+- Ébola en Congo: salud con riesgo y ya está programado a las 14:00.
+- Dron contra petrolero en Basora: ya salió a las 12:00.
+
+Piezas de ÚLTIMA NOTICIA hoy: 1 de 6 (OpenAI, 09:58).
+Limpieza: se borró del repo el aviso de las 12:40.
+Para que el monitoreo vuelva a funcionar hay que permitir WebFetch sin aprobación manual en esta tarea programada.
