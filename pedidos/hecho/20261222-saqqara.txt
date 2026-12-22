@@ -1,4 +1,0 @@
-buscar: Saqqara necropolis
-buscar: Khaemwaset statue
-buscar: Ramesses II statue Memphis
-buscar: Saqqara sarcophagus granite
