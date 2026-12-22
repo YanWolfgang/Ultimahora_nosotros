@@ -1,4 +1,0 @@
-buscar: Chalamet
-buscar: China Film Museum
-buscar: Villeneuve Dune premiere
-buscar: Dune Part Two premiere
