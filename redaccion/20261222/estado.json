@@ -66,11 +66,123 @@
   "cerrado": true
  },
  "C": {
-  "menu_enviado": null,
+  "menu_enviado": "12:00",
+  "opciones": {
+   "L1": {
+    "tema": "Trump recibe a Eisenkot en Mar-a-Lago",
+    "fuentes": [
+     "https://www.infobae.com/america/agencias/2026/12/22/temas-del-dia-de-internacional-del-martes-22-de-diciembre-1200-gmt/"
+    ],
+    "estrella": true
+   },
+   "L2": {
+    "tema": "Regreso gradual de militares a cuarteles",
+    "fuentes": [
+     "https://www.unotv.com/nacional/las-de-hoy-22-de-diciembre-de-2026/"
+    ],
+    "estrella": false
+   },
+   "L3": {
+    "tema": "EU endurece control de chips; China responde",
+    "fuentes": [
+     "https://www.unotv.com/nacional/las-de-hoy-22-de-diciembre-de-2026/",
+     "https://www.diariobitcoin.com/regulacion/china-promete-responder-a-los-nuevos-controles-de-ee-uu-sobre-chips-y-computacion-cuantica/"
+    ],
+    "estrella": true
+   },
+   "L4": {
+    "tema": "Sheikh Hasina regresa a Bangladés",
+    "fuentes": [
+     "https://www.infobae.com/america/agencias/2026/12/22/temas-del-dia-de-internacional-del-martes-22-de-diciembre-1200-gmt/"
+    ],
+    "estrella": false
+   },
+   "L5": {
+    "tema": "Veredicto segundo juicio Maradona",
+    "fuentes": [
+     "https://www.infobae.com/america/agencias/2026/12/22/temas-del-dia-de-internacional-del-martes-22-de-diciembre-1200-gmt/"
+    ],
+    "estrella": false
+   },
+   "L6": {
+    "tema": "NL: Frente frío 14",
+    "fuentes": [
+     "https://abcnoticias.mx/local/2026/12/22/clima-en-nuevo-leon-hoy-martes-22-de-diciembre-frente-frio-14-299246.html",
+     "https://www.nmas.com.mx/nuevo-leon/clima/pronostico-del-tiempo/clima-en-monterrey-nuevo-leon-martes-22-diciembre-2026-pronostican-descenso-de-temperaturas-por-frente-frio-14/"
+    ],
+    "estrella": true
+   },
+   "L7": {
+    "tema": "NL: gobierno de Samuel García cierra oficinas",
+    "fuentes": [
+     "https://lopezdoriga.com/nacional/gobierno-de-nuevo-leon-adelanta-vacaciones-en-medio-de-senalamientos-a-samuel-garcia/",
+     "https://www.dallasnews.com/espanol/al-dia/mexico/article/samuel-garcia-investigacion-corrupcion-cierre-22586529.php"
+    ],
+    "estrella": true
+   },
+   "L8": {
+    "tema": "Operación Enjambre extorsión Edomex",
+    "fuentes": [
+     "https://www.unotv.com/nacional/las-de-hoy-22-de-diciembre-de-2026/"
+    ],
+    "estrella": false
+   },
+   "N1": {
+    "tema": "Militares a los cuarteles",
+    "fuentes": [
+     "https://www.unotv.com/nacional/las-de-hoy-22-de-diciembre-de-2026/",
+     "https://mexiconewsdaily.com/news/mexican-military-return-barracks-2028-sheinbaum-declares-ending-policing-role/"
+    ],
+    "estrella": true
+   },
+   "N2": {
+    "tema": "Guerra de los chips",
+    "fuentes": [
+     "https://www.unotv.com/nacional/las-de-hoy-22-de-diciembre-de-2026/"
+    ],
+    "estrella": false
+   },
+   "N3": {
+    "tema": "Samuel García contra las investigaciones",
+    "fuentes": [
+     "https://www.radioformula.com.mx/opinion/samuel-garcia-atrincherado-20261217-0082.html",
+     "https://www.jornada.com.mx/2026/12/19/politica/004n2pol?partner=rss"
+    ],
+    "estrella": false
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
   "cerrado": false
  },
  "D": {
-  "menu_enviado": null,
+  "menu_enviado": "12:00",
+  "opciones": {
+   "R1": {
+    "tema": "Rescate de los sobrevivientes de los Andes (22 dic 1972)",
+    "estrella": true
+   },
+   "R2": {
+    "tema": "La Nochebuena, flor mexicana de la Navidad",
+    "estrella": true
+   },
+   "R3": {
+    "tema": "Mary Celeste",
+    "estrella": false
+   },
+   "R4": {
+    "tema": "Victor Lustig y la Torre Eiffel",
+    "estrella": false
+   },
+   "R5": {
+    "tema": "Isla de las Muñecas de Xochimilco",
+    "estrella": false
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
   "cerrado": false
  }
 }
