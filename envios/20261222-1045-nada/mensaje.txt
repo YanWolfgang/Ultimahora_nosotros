@@ -1,0 +1,9 @@
+⚪ Sin noticia (vuelta 10:45 h): no se publicó nada.
+
+Portadas: otra vez no se pudo leer ninguna. Infobae México, Infobae América, Milenio, El Financiero y Expansión fallaron con el mismo bloqueo de permisos de lectura web de las vueltas de 08:40 y 09:45 (el permiso de lectura no se respondió a tiempo; no es falla de los sitios). Reuters y AP en español no se intentaron por el mismo motivo. El buscador solo devuelve enlaces sin texto, así que no se puede verificar nada con dos medios.
+
+Sin poder leer notas no hay noticias candidatas evaluables en esta vuelta. Lo que sí está en la parrilla de hoy: el resumen de las 06:30 y la pieza del puente de Crimea programada a las 12:00, así que esos temas quedan cubiertos.
+
+Para que el monitoreo vuelva a funcionar hay que darle a la tarea permiso de lectura web (WebFetch) sin que pida aprobación en cada vuelta.
+
+Piezas de hoy: 0 de 6.
