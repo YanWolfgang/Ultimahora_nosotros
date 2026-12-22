@@ -184,8 +184,11 @@
    }
   },
   "recordatorio": "13:16",
-  "eleccion": null,
-  "tareas_creadas": [],
-  "cerrado": false
+  "eleccion": "sin respuesta: se usaron las ⭐ R1 y R2 (15:05)",
+  "tareas_creadas": [
+   "1221790973551745",
+   "1221791018425906"
+  ],
+  "cerrado": true
  }
 }
