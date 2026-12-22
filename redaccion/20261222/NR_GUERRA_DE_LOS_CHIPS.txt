@@ -1,0 +1,45 @@
+HOOK
+Estados Unidos no quiere que China consiga los chips más avanzados del mundo, ni las máquinas para fabricarlos. Y China ya avisó que va a responder.
+
+CTA
+Antes de contarte por qué estas pequeñas piezas están en el centro de la pelea entre las dos potencias, síguenos para más noticias.
+
+CONTEXTO GENERAL
+Los chips son las piezas que hacen funcionar celulares, computadoras, autos y, sobre todo, la inteligencia artificial. Quien tiene los más potentes lleva ventaja en la economía y también en lo militar.
+
+El domingo 20 de diciembre, el Senado de Estados Unidos aprobó por unanimidad una ley para endurecer la venta de esta tecnología. Un día después, la Cámara de Representantes la aprobó 331 votos a cero. Se llama Ley de Modernización de los Controles de Exportación de 2026, y ahora solo falta que Donald Trump la firme.
+
+CONTEXTO A FONDO
+Según Quartz, la ley prohíbe vender a China equipo para fabricar chips, mantiene fuera de ese país los chips de inteligencia artificial más avanzados, como los Blackwell de Nvidia, y les da a los aliados de Estados Unidos 150 días para alinear sus propias reglas. También aumenta las multas para quien viole los controles.
+
+El tema se calentó después de que la cadena CBS reportó un presunto contrabando de al menos 1,200 millones de dólares en chips de Nvidia hacia China.
+
+Y no es la única medida. El 11 de diciembre, el Departamento de Comercio anunció que pedirá permisos especiales para exportar ciertos equipos y programas de computación cuántica, además de una tecnología para diseñar chips.
+
+DIFERENTES POSTURAS
+Trump defendió el jueves 18 una legislación más dura para mantener el control de los chips más avanzados. Eso fue días después de reunirse con Xi Jinping en la cumbre del G20 en Miami, donde, según la versión china, se mostró dispuesto a exportar más chips a China. La Casa Blanca no ha dicho si firmará la ley.
+
+China rechaza las medidas. Su cancillería pidió a Washington dejar de "politizar y utilizar como arma" los temas económicos. El Ministerio de Comercio acusó a Estados Unidos de presionar con sanciones a otros países para que sigan sus reglas, advirtió de "medidas firmes de respuesta" y dijo que estos controles también van a dañar a las empresas estadounidenses de chips, nube y software.
+
+CIERRE
+Por ahora, China no ha dicho qué medidas va a tomar, y la ley sigue esperando la firma de Trump.
+
+Y tú, ¿crees que estas restricciones frenen a China o que la empujen a fabricar sus propios chips? Te leemos en los comentarios y recuerda que te enteraste con Nosotros.
+
+TÍTULO:
+LA GUERRA DE LOS CHIPS: ESTADOS UNIDOS APRIETA Y CHINA PROMETE RESPONDER
+
+COPY:
+💻 El Congreso de Estados Unidos aprobó una ley que prohíbe vender a China equipo para fabricar chips y mantiene fuera de ese país los chips de inteligencia artificial más avanzados.
+Ahora solo falta la firma de Donald Trump.
+China acusa a Washington de usar la economía como arma y promete "medidas firmes de respuesta".
+#Chips #China #EstadosUnidos #InteligenciaArtificial #Trump #Noticias
+
+FUENTES:
+https://www.infobae.com/america/agencias/2026/12/21/china-promete-responder-al-endurecimiento-de-los-controles-de-chips-aprobado-por-eeuu/ (EFE)
+https://es.qz.com/china-countermeasures-ai-chip-export-bill-congress-122226
+https://www.elnacional.com/2026/12/china-acusa-a-ee-uu-de-querer-coaccionar-a-terceros-paises-con-sus-controles-de-chips/
+https://criptotendencia.com/2026/12/15/estados-unidos-controles-exportacion-tecnologia-cuantica-chips/
+https://www.diariobitcoin.com/regulacion/china-promete-responder-a-los-nuevos-controles-de-ee-uu-sobre-chips-y-computacion-cuantica/
+NOTA PARA IAN: el detalle de lo que prohíbe la ley (equipo, Blackwell, 150 días, multas) viene de Quartz, que cita a los comités del Congreso. El Nacional dice que también abarca a Irán, Cuba y Corea del Norte. Los datos de la regla de computación cuántica vienen de medios especializados en cripto (Criptotendencia y Diariobitcoin). Si Trump firma o veta la ley antes de grabar, hay que cambiar el cierre.
+Redactado por Claude (suplencia de Angélica).

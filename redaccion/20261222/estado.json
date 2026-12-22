@@ -152,9 +152,12 @@
    }
   },
   "recordatorio": null,
-  "eleccion": null,
-  "tareas_creadas": [],
-  "cerrado": false
+  "eleccion": "L1 L2 L3 L5 N2 (12:11, \"1,2,3, y 5 y n2\")",
+  "tareas_creadas": [
+   "1221774324881360",
+   "1221774631276302"
+  ],
+  "cerrado": true
  },
  "D": {
   "menu_enviado": "12:00",
@@ -180,7 +183,7 @@
     "estrella": false
    }
   },
-  "recordatorio": null,
+  "recordatorio": "13:16",
   "eleccion": null,
   "tareas_creadas": [],
   "cerrado": false
