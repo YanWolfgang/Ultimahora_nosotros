@@ -1,0 +1,23 @@
+{
+ "fecha": "20261222",
+ "dia": "martes",
+ "bloques_hoy": ["A", "C", "D"],
+ "archivos_usados": [],
+ "A": {
+  "menu_enviado": "08:06",
+  "opciones": {
+   "1": {"tema": "Ucrania lanza 200 drones y misiles contra el puente de Crimea", "fuentes": ["https://es.euronews.com/2026/12/21/suspenden-el-trafico-en-el-puente-de-crimea-tras-un-nuevo-ataque-masivo-ucraniano-con-dron", "https://es.ara.cat/internacional/europa/ucrania-lanza-bombardeo-puente-crimea-dice-haber-incomunicado-peninsula_1_5949560.html", "https://thedefensepost.com/2026/12/20/russia-says-ukraine-fired-over-200-drones-missiles-at-crimean-bridge/"], "estrella": true},
+   "2": {"tema": "Sheinbaum rechaza intervencion militar de EU en Cuba", "fuentes": ["https://www.infobae.com/mexico/2026/12/21/las-intervenciones-no-llevan-a-nada-bueno-nunca-sheinbaum-responde-tras-reportes-de-una-posible-operacion-militar-de-eeuu/", "https://keyt.com/latino/cnn-spanish/2026/12/17/ee-uu-esta-planificando-una-posible-operacion-militar-en-cuba-segun-fuentes/"], "estrella": true},
+   "3": {"tema": "Muere Frankie Valli, voz de The Four Seasons, a los 92", "fuentes": ["https://www.euronews.com/2026/12/21/frankie-valli-four-seasons-frontman-with-a-famous-falsetto-dies-at-92", "https://www.unotv.com/entretenimiento/muere-frankie-valli-vocalista-de-the-four-seasons-y-autor-del-tema-de-vaselina-a-los-92-anos/"], "estrella": false},
+   "4": {"tema": "Nadella advierte que laboratorios de IA cobran impuesto a la ciberdefensa", "fuentes": ["https://www.euronews.com/2026/12/21/microsofts-nadella-warns-ai-labs-risk-imposing-a-permanent-tax-on-cyber-defence"], "estrella": false},
+   "5": {"tema": "Exhiben el unico abanico de plumas de Tutankamon tras restauracion", "fuentes": ["https://www.euronews.com/2026/12/21/once-deemed-too-delicate-to-move-tutankhamuns-only-surviving-ostrich-feather-fan-goes-on-d"], "estrella": false},
+   "6": {"tema": "NL: caos vial en autopista Monterrey-Nuevo Laredo antes de Navidad", "fuentes": ["https://www.publimetro.com.mx/nuevo-leon/2026/12/21/autopista-monterrey-nuevo-laredo-registra-caos-vial-antes-de-navidad/"], "estrella": false}
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ },
+ "C": {"menu_enviado": null, "cerrado": false},
+ "D": {"menu_enviado": null, "cerrado": false}
+}
