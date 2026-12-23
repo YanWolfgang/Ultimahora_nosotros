@@ -1,0 +1,64 @@
+{
+ "fecha": "20261223",
+ "dia": "miercoles",
+ "bloques_hoy": [
+  "A",
+  "C"
+ ],
+ "archivos_usados": [],
+ "A": {
+  "menu_enviado": "07:59",
+  "opciones": {
+   "1": {
+    "tema": "Explosión en fábrica de municiones en Serbia deja 20 muertos",
+    "fuentes": [
+     "https://es.euronews.com/2026/12/22/serbia-eleva-a-20-los-muertos-por-las-explosiones-en-una-fabrica-de-municiones"
+    ],
+    "estrella": true
+   },
+   "2": {
+    "tema": "Antimonopolio aprueba fusión Volaris y Viva Aerobus",
+    "fuentes": [
+     "https://www.unotv.com/negocios/fusion-entre-volaris-y-viva-aerobus-ya-tiene-el-aval-de-la-comision-antimonopolio/"
+    ],
+    "estrella": true
+   },
+   "3": {
+    "tema": "Muere mexicano detenido por ICE en Tennessee; suman 19",
+    "fuentes": [
+     "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-22-de-diciembre-de-2026/"
+    ],
+    "estrella": false
+   },
+   "4": {
+    "tema": "Ucrania primer ataque con misil balístico propio",
+    "fuentes": [
+     "https://es.euronews.com/2026/12/22/zelenski-anuncia-el-primer-ataque-eficaz-de-ucrania-con-su-propio-misil-balistico"
+    ],
+    "estrella": false
+   },
+   "5": {
+    "tema": "NL: denuncias por fraude suben 30%",
+    "fuentes": [
+     "https://abcnoticias.mx/local/2026/12/23/aumentan-30-las-denuncias-por-fraude-en-nuevo-leon-299352.html"
+    ],
+    "estrella": false
+   },
+   "6": {
+    "tema": "Kim Jong-un refuerza arsenal nuclear",
+    "fuentes": [
+     "https://es.euronews.com/2026/12/22/kim-jong-un-anuncia-medidas-adicionales-reforzar-fuerzas-nucleares-corea-norte"
+    ],
+    "estrella": false
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ },
+ "C": {
+  "menu_enviado": null,
+  "cerrado": false
+ }
+}
