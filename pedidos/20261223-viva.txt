@@ -1,0 +1,3 @@
+buscar: VivaAerobus Airbus
+buscar: VivaAerobus A321neo
+buscar: Monterrey airport VivaAerobus
