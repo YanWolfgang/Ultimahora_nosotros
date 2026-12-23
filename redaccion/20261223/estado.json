@@ -155,8 +155,12 @@
    }
   },
   "recordatorio": null,
-  "eleccion": null,
-  "tareas_creadas": [],
-  "cerrado": false
+  "eleccion": "L1 L2 L3 L5 N1 (msg 12:00: '1,2,3 y 5 y n1')",
+  "tareas_creadas": [
+   "1221819726018387",
+   "1221819828574215"
+  ],
+  "cerrado": true,
+  "cerrado_hora": "13:10"
  }
 }
