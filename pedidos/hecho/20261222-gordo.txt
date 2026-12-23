@@ -1,5 +1,0 @@
-buscar: Aranda de Duero
-buscar: Aranda de Duero plaza mayor
-buscar: Lotería de Navidad décimo
-buscar: Sorteo Lotería de Navidad bombo
-buscar: Lotería de Navidad administración
