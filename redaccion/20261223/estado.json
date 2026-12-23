@@ -63,7 +63,100 @@
   "nota_p1": "ya salió como ÚLTIMA; ofrecí cambiar por opción 1"
  },
  "C": {
-  "menu_enviado": null,
+  "menu_enviado": "12:05",
+  "opciones": {
+   "L1": {
+    "tema": "Muere Clint Eastwood a los 96 años",
+    "fuentes": [
+     "https://www.milenio.com/espectaculos/famosos/clint-eastwood-muere-legendario-actor-director-cine",
+     "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+     "https://www.infobae.com/america/agencias/2026/12/23/temas-del-dia-de-efe-internacional-del-miercoles-23-de-diciembre-1200-gmt/"
+    ],
+    "estrella": true
+   },
+   "L2": {
+    "tema": "Tren Interoceánico reabriría a mediados de 2027",
+    "fuentes": [
+     "https://www.informador.mx/mexico/mexico-reabriria-tren-interoceanico-a-mediados-de-2027-tras-descarrilamiento-que-dejo-14-muertos-20261223-0046.html",
+     "https://heraldodemexico.com.mx/nacional/2026/12/23/sheinbaum-confirma-fecha-para-el-regreso-del-tren-interoceanico-y-anuncia-ajustes-en-la-via-tras-descarrilamiento-2937270.html"
+    ],
+    "estrella": true
+   },
+   "L3": {
+    "tema": "Arrancan treguas navideñas Rusia-Ucrania",
+    "fuentes": [
+     "https://www.infobae.com/america/agencias/2026/12/23/temas-del-dia-de-efe-internacional-del-miercoles-23-de-diciembre-1200-gmt/",
+     "https://www.pauta.cl/actualidad/2026/12/14/de-navidad-a-enero-rusia-anuncia-tres-pausas-en-los-combates-en-ucrania-tras-gestiones-de-trump.html"
+    ],
+    "estrella": true
+   },
+   "L4": {
+    "tema": "ONU vota a Catherine Pollard como jefa interina",
+    "fuentes": [
+     "https://www.infobae.com/america/agencias/2026/12/23/temas-del-dia-de-efe-news-latino-del-miercoles-23-de-diciembre/",
+     "https://elespanol.com/mundo/20261221/onu-no-logra-pactar-relevo-guterres-elige-catherine-pollard-secretaria-general-interina-febrero/1003744503045_0.html"
+    ],
+    "estrella": false
+   },
+   "L5": {
+    "tema": "NL: frente frío, viernes 25 el día más helado",
+    "fuentes": [
+     "https://abcnoticias.mx/local/2026/12/23/cuantos-dias-durara-el-frio-intenso-en-nuevo-leon-estos-seran-los-dias-mas-helados-299355.html",
+     "https://abcnoticias.mx/local/2026/12/23/clima-en-nuevo-leon-hoy-miercoles-frente-frio-14-y-heladas-299351.html"
+    ],
+    "estrella": true
+   },
+   "L6": {
+    "tema": "NL: piden TAG en caseta de Sabinas Hidalgo",
+    "fuentes": [
+     "https://abcnoticias.mx/local/2026/12/23/adios-al-efectivo-carretera-monterrey-nuevo-laredo-hace-llamado-por-largas-filas-299371.html"
+    ],
+    "estrella": false
+   },
+   "L7": {
+    "tema": "Polémica por G20 en club de golf de Trump",
+    "fuentes": [
+     "https://www.infobae.com/america/agencias/2026/12/23/temas-del-dia-de-efe-internacional-del-miercoles-23-de-diciembre-1200-gmt/",
+     "https://www.univision.com/noticias/estados-unidos/a-una-semana-del-polemico-g20-en-el-club-de-trump-en-doral-quienes-asisten-quienes-quedaron-fuera-y-que-se-espera-de-la-cumbre"
+    ],
+    "estrella": false
+   },
+   "L8": {
+    "tema": "Paraguay: inundaciones por El Niño, 26 muertos",
+    "fuentes": [
+     "https://www.infobae.com/america/agencias/2026/12/23/temas-del-dia-de-efe-internacional-del-miercoles-23-de-diciembre-1200-gmt/",
+     "https://www.telesurtv.net/registran-25-muertos-por-inundaciones-en-paraguay/"
+    ],
+    "estrella": false
+   },
+   "N1": {
+    "tema": "Clint Eastwood, la leyenda que se fue",
+    "fuentes": [
+     "https://www.milenio.com/espectaculos/famosos/clint-eastwood-muere-legendario-actor-director-cine",
+     "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+    ],
+    "estrella": true
+   },
+   "N2": {
+    "tema": "Treguas navideñas: ¿camino a la paz?",
+    "fuentes": [
+     "https://www.infobae.com/america/agencias/2026/12/23/temas-del-dia-de-efe-internacional-del-miercoles-23-de-diciembre-1200-gmt/",
+     "https://www.pauta.cl/actualidad/2026/12/14/de-navidad-a-enero-rusia-anuncia-tres-pausas-en-los-combates-en-ucrania-tras-gestiones-de-trump.html"
+    ],
+    "estrella": false
+   },
+   "N3": {
+    "tema": "Tren Interoceánico: del descarrilamiento a la reapertura",
+    "fuentes": [
+     "https://www.informador.mx/mexico/mexico-reabriria-tren-interoceanico-a-mediados-de-2027-tras-descarrilamiento-que-dejo-14-muertos-20261223-0046.html",
+     "https://heraldodemexico.com.mx/nacional/2026/12/23/sheinbaum-confirma-fecha-para-el-regreso-del-tren-interoceanico-y-anuncia-ajustes-en-la-via-tras-descarrilamiento-2937270.html"
+    ],
+    "estrella": false
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
   "cerrado": false
  }
 }
