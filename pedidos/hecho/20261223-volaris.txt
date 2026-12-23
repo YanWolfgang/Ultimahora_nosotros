@@ -1,4 +1,0 @@
-buscar: Volaris Airbus A320neo
-buscar: Viva Aerobus Airbus A321neo
-buscar: Volaris Viva Aerobus airport
-buscar: Aeropuerto Internacional de la Ciudad de México Terminal 1
