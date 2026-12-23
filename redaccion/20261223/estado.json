@@ -53,9 +53,14 @@
    }
   },
   "recordatorio": null,
-  "eleccion": null,
-  "tareas_creadas": [],
-  "cerrado": false
+  "eleccion": "2 3 (08:15)",
+  "tareas_creadas": [
+   "1221815074223111",
+   "1221815082591765"
+  ],
+  "cerrado": true,
+  "cerrado_hora": "09:10",
+  "nota_p1": "ya salió como ÚLTIMA; ofrecí cambiar por opción 1"
  },
  "C": {
   "menu_enviado": null,
