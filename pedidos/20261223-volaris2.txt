@@ -1,0 +1,3 @@
+buscar: Volaris A320neo
+buscar: Viva Aerobus A320
+buscar: Volaris aircraft Mexico
