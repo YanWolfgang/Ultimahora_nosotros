@@ -1,4 +1,0 @@
-buscar: tomatoes market Mexico
-buscar: Central de Abasto Ciudad de México
-buscar: jitomate mercado
-buscar: mercado verduras México
