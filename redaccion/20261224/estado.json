@@ -64,8 +64,82 @@
   "cerrado": true
  },
  "C": {
-  "menu_enviado": null,
-  "opciones": {},
+  "menu_enviado": "12:05",
+  "opciones": {
+   "L1": {
+    "tema": "México condena plan de EU contra Cuba; Rusia advierte a Washington",
+    "fuentes": [
+     "https://www.jornada.com.mx/noticia/2026/12/23/politica/mexico-condena-la-pretension-de-eu-de-intervenir-militarmente-a-cuba-a-traves-de-guantanamo-dice-sheinbaum",
+     "https://www.jornada.com.mx/noticia/2026/12/24/mundo/rusia-advierte-a-eu-sobre-tomar-medidas-precipitadas-contra-cuba"
+    ],
+    "estrella": true
+   },
+   "L2": {
+    "tema": "Juez federal frena deportación de miles de refugiados somalíes en EU",
+    "fuentes": [
+     "https://www.jornada.com.mx/noticia/2026/12/23/mundo/un-juez-federal-detiene-el-plan-del-gobierno-de-trump-para-deportar-a-miles-de-refugiados-somalies"
+    ],
+    "estrella": false
+   },
+   "L3": {
+    "tema": "China evalúa prohibir exportación de tierras raras por veto a chips",
+    "fuentes": [
+     "https://www.jornada.com.mx/noticia/2026/12/23/economia/china-baraja-restringir-mas-las-tierras-raras-mientras-trump-duda-si-firmara-ley-de-chips"
+    ],
+    "estrella": false
+   },
+   "L4": {
+    "tema": "Salario mínimo sube 10.5% en 2027; Conasami calcula impacto en empresas",
+    "fuentes": [
+     "https://www.jornada.com.mx/noticia/2026/12/23/economia/conasami-alza-de-105-al-salario-minimo-2027-elevara-052-en-los-costos-de-empresas"
+    ],
+    "estrella": true
+   },
+   "L5": {
+    "tema": "NL: juez reserva decisión sobre cuentas congeladas de Samuel García",
+    "fuentes": [
+     "https://www.jornada.com.mx/noticia/2026/12/23/politica/juzgado-reserva-decision-sobre-suspension-definitiva-a-samuel-garcia-contra-congelamiento-de-sus-cuentas",
+     "https://www.jornada.com.mx/noticia/2026/12/23/estados/se-deslinda-fiscal-general-de-nuevo-leon-sobre-carpetas-de-investigacion-contra-samuel-garcia-sepulveda"
+    ],
+    "estrella": true
+   },
+   "L6": {
+    "tema": "Duilio Davino deja la Selección; Andrés Lillini toma el mando rumbo a 2030",
+    "fuentes": [
+     "https://www.jornada.com.mx/noticia/2026/12/23/deportes/duilio-davino-sale-de-la-seleccion-mexicana-andres-lillini-toma-el-mando-rumbo-a-2030"
+    ],
+    "estrella": true
+   },
+   "L7": {
+    "tema": "Vence plazo para vincular celulares: más de 113 millones de líneas registradas",
+    "fuentes": [
+     "https://www.jornada.com.mx/noticia/2026/12/23/economia/mexico-supera-los-113-millones-de-lineas-moviles-vinculadas-termina-el-plazo-para-el-digito-9"
+    ],
+    "estrella": false
+   },
+   "L8": {
+    "tema": "Lagos de Moreno: sentencian a 60 años a cinco por desaparición de jóvenes",
+    "fuentes": [
+     "https://www.jornada.com.mx/noticia/2026/12/23/estados/sentencian-a-cinco-hombres-a-60-anos-de-prision-por-desaparicion-de-jovenes-en-lagos-de-moreno"
+    ],
+    "estrella": false
+   },
+   "N1": {
+    "tema": "Cuba y EU: ¿se acerca una intervención militar en la isla?",
+    "fuentes": [],
+    "estrella": true
+   },
+   "N2": {
+    "tema": "Tierras raras: el arma con la que China presiona a EU",
+    "fuentes": [],
+    "estrella": false
+   },
+   "N3": {
+    "tema": "Salario mínimo 2027: cuánto sube y a quién le pega",
+    "fuentes": [],
+    "estrella": false
+   }
+  },
   "recordatorio": null,
   "eleccion": null,
   "tareas_creadas": [],
