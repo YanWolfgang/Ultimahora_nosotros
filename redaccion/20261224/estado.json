@@ -56,9 +56,12 @@
    }
   },
   "recordatorio": "08:59",
-  "eleccion": null,
-  "tareas_creadas": [],
-  "cerrado": false
+  "eleccion": "sin respuesta: se usaron las ⭐ 1 y 3",
+  "tareas_creadas": [
+   "1221837145822850",
+   "1221837217284618"
+  ],
+  "cerrado": true
  },
  "C": {
   "menu_enviado": null,
