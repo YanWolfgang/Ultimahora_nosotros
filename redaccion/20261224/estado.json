@@ -1,0 +1,19 @@
+{
+ "fecha": "20261224",
+ "dia": "jueves",
+ "bloques_hoy": ["A", "C"],
+ "archivos_usados": [],
+ "A": {
+  "menu_enviado": "08:05",
+  "opciones": {
+   "1": {"tema": "Reportan planes en el Pentágono para atacar Cuba; Rusia advierte a EU", "fuentes": ["https://www.jornada.com.mx/noticia/2026/12/24/mundo/en-secreto-planean-en-el-pentagono-y-maralago-atacar-a-cuba", "https://www.jornada.com.mx/noticia/2026/12/24/mundo/rusia-advierte-a-eu-sobre-tomar-medidas-precipitadas-contra-cuba"], "estrella": true},
+   "2": {"tema": "EU y China prorrogan su tregua comercial hasta julio de 2027", "fuentes": ["https://1001rss.com/article/4747829-jueves-24-de-diciembre-de-2026-08-00-gmt", "https://www.jornada.com.mx/noticia/2026/12/23/economia/eu-y-china-acuerdan-prorrogar-el-acuerdo-de-busan-hasta-el-10-de-julio-de-2027"], "estrella": false},
+   "3": {"tema": "Final femenil America-Rayadas rompe record: 17.6 millones de espectadores", "fuentes": ["https://abcnoticias.mx/deportes/2026/12/23/america-y-rayadas-imponen-record-de-audiencia-con-176-millones-de-espectadores-en-la-gran-final-299405.html", "https://www.jornada.com.mx/noticia/2026/12/23/deportes/final-de-futbol-femenil-rompe-records-de-audiencia"], "estrella": true},
+   "4": {"tema": "NASA hace caminata espacial para reparar falla en la EEI", "fuentes": ["https://1001rss.com/article/4747829-jueves-24-de-diciembre-de-2026-08-00-gmt"], "estrella": false},
+   "5": {"tema": "Cenas de Navidad y Año Nuevo dejaran derrama de 214 mil mdp", "fuentes": ["https://www.jornada.com.mx/noticia/2026/12/23/economia/cenas-de-navidad-y-ano-nuevo-dejaran-derrama-de-214-mil-millones-de-pesos"], "estrella": false},
+   "6": {"tema": "Chiapas: 11 muertos al desbarrancarse transporte publico en Union Juarez", "fuentes": ["https://www.jornada.com.mx/noticia/2026/12/23/estados/en-chiapas-murieron-al-menos-11-personas-tras-desbarrancarse-unidad-de-transporte-publico"], "estrella": false}
+  },
+  "recordatorio": null, "eleccion": null, "tareas_creadas": [], "cerrado": false
+ },
+ "C": {"menu_enviado": null, "opciones": {}, "recordatorio": null, "eleccion": null, "tareas_creadas": [], "cerrado": false}
+}
