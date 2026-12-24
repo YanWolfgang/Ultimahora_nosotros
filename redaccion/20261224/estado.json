@@ -140,7 +140,7 @@
     "estrella": false
    }
   },
-  "recordatorio": null,
+  "recordatorio": "12:59",
   "eleccion": null,
   "tareas_creadas": [],
   "cerrado": false
