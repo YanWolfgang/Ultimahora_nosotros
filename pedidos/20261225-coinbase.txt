@@ -1,0 +1,4 @@
+buscar: Coinbase
+buscar: Coinbase office
+buscar: cryptocurrency coins bitcoin ethereum
+buscar: Coinbase app smartphone
