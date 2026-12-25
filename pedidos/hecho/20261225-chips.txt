@@ -1,6 +1,0 @@
-buscar: semiconductor wafer
-buscar: Nvidia H100 GPU
-buscar: Donald Trump official portrait 2025
-buscar: Ministry of Foreign Affairs China building Beijing
-buscar: United States Capitol dome
-buscar: rare earth oxides
