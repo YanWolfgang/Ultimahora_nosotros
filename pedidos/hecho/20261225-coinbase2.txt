@@ -1,4 +1,0 @@
-buscar: bitcoin coins
-buscar: cryptocurrency
-buscar: ethereum coin
-buscar: cryptocurrency exchange smartphone
