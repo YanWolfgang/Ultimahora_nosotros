@@ -1,0 +1,302 @@
+{
+ "titulo": "Ormuz: Irán dice que 14 barcos chocaron con minas",
+ "duracion": 20.2,
+ "voz_fin": 19.6,
+ "gancho_hasta": 3.5,
+ "palabras": "0.0 Irán|0.337 dice|0.592 que|0.72 catorce|1.115 barcos|1.486 chocaron|1.881 con|2.032 minas|2.368 en|2.496 solo|2.891 dos|3.204 días.|3.599 Estados|4.017 Unidos|4.365 responde:|4.981 es|5.259 mentira.|5.875 Todo|6.165 pasa|6.606 en|6.885 Ormuz,|7.512 la|7.663 ruta|7.941 por|8.104 donde|8.324 se|8.44 movía|8.916 una|9.149 quinta|9.462 parte|9.752 del|9.915 petróleo|10.321 del|10.472 mundo.|10.937 La|11.076 versión|11.413 de|11.482 Irán|11.749 sigue|12.04 sin|12.213 confirmarse|12.875 de|13.003 forma|13.258 independiente.|14.257 Pero|14.477 si|14.57 esa|14.744 ruta|15.0 se|15.116 complica,|15.789 el|15.987 petróleo|16.451 podría|16.892 subir.|17.496 Síguenos|18.065 para|18.297 saber|18.703 qué|18.889 sigue.",
+ "clips": {
+  "gra": {
+   "commons": "VOA footage of seized Iranian oil tanker Grace 1 in Gibraltar.webm",
+   "credito": "Gibraltar, 2019. Voice of America"
+  },
+  "irgc": {
+   "commons": "\"Unsafe and Unprofessional Interaction with IRGCN FIAC in Strait of Hormuz\" May 10 2021 (2).webm",
+   "credito": "Ormuz, 2021. U.S. Navy"
+  },
+  "nio": {
+   "commons": "Oil tanker Niovi seized by Iran's Islamic Revolutionary Guard Corps Navy.webm",
+   "credito": "Ormuz, 2023. U.S. Navy",
+   "recorte": "1520:830:140:110"
+  },
+  "bl1": {
+   "commons": "U S Forces Enforce Blockade Against Iran (1006029).webm",
+   "credito": "Abril de 2026. U.S. Navy"
+  },
+  "tri": {
+   "commons": "USS Tripoli (LHA 7) Sails in the Arabian Sea (1006026).webm",
+   "credito": "Mar Arábigo, abril de 2026. U.S. Navy"
+  },
+  "per": {
+   "commons": "USS Rafael Peralta Enforces Maritime Blockade (1006061).webm",
+   "credito": "Abril de 2026. U.S. Navy",
+   "recorte": "1880:1080:198:0"
+  },
+  "cal": {
+   "commons": "20200423 - Oil Tankers sit off the coast of Southern California.webm",
+   "credito": "California, 2020. U.S. Coast Guard"
+  }
+ },
+ "cortes": [
+  {
+   "a": 0,
+   "b": 0.6,
+   "clip": "gra",
+   "src": 3,
+   "vel": 1.6,
+   "x": 0.55
+  },
+  {
+   "a": 0.6,
+   "b": 1.15,
+   "clip": "irgc",
+   "src": 3,
+   "vel": 1.6,
+   "x": 0.4
+  },
+  {
+   "a": 1.15,
+   "b": 1.9,
+   "clip": "nio",
+   "src": 30,
+   "vel": 2,
+   "x": 0.55
+  },
+  {
+   "a": 1.9,
+   "b": 2.6,
+   "clip": "bl1",
+   "src": 22,
+   "vel": 1.5,
+   "x": 0.55
+  },
+  {
+   "a": 2.6,
+   "b": 3.6,
+   "clip": "gra",
+   "src": 20,
+   "vel": 1.6,
+   "x": 0.7
+  },
+  {
+   "a": 3.6,
+   "b": 4.6,
+   "clip": "tri",
+   "src": 3,
+   "vel": 1.5,
+   "x": 0.62,
+   "zoom": 1.9,
+   "y": 0.75
+  },
+  {
+   "a": 4.6,
+   "b": 5.87,
+   "clip": "per",
+   "src": 17,
+   "vel": 1.5,
+   "x": 0.5,
+   "zoom": 1.5,
+   "y": 0.45
+  },
+  {
+   "a": 5.87,
+   "b": 8.9,
+   "clip": "MAPA",
+   "src": 0
+  },
+  {
+   "a": 8.9,
+   "b": 10.93,
+   "clip": "cal",
+   "src": 33,
+   "vel": 1.8,
+   "x": 0.5,
+   "oscuro": 0.3
+  },
+  {
+   "a": 10.93,
+   "b": 12.6,
+   "clip": "nio",
+   "src": 8,
+   "vel": 1.8,
+   "x": 0.5
+  },
+  {
+   "a": 12.6,
+   "b": 14.25,
+   "clip": "bl1",
+   "src": 26,
+   "vel": 1.5,
+   "x": 0.75
+  },
+  {
+   "a": 14.25,
+   "b": 15.8,
+   "clip": "gra",
+   "src": 42,
+   "vel": 1.4,
+   "x": 0.6
+  },
+  {
+   "a": 15.8,
+   "b": 17.49,
+   "clip": "per",
+   "src": 44,
+   "vel": 1.5,
+   "x": 0.3,
+   "zoom": 1.3,
+   "y": 0.5
+  },
+  {
+   "a": 17.49,
+   "b": 20.3,
+   "clip": "cal",
+   "src": 20,
+   "vel": 1,
+   "x": 0.5,
+   "oscuro": 0.55
+  }
+ ],
+ "titulares": [
+  {
+   "a": 0,
+   "b": 3.6,
+   "y": 330,
+   "txt": "IRÁN DICE:",
+   "tam": 84,
+   "fondo": "blanco",
+   "color": "tinta",
+   "rot": -2
+  },
+  {
+   "a": 0,
+   "b": 3.6,
+   "y": 455,
+   "txt": "14 BARCOS",
+   "tam": 138,
+   "fondo": "rojo",
+   "color": "blanco",
+   "rot": -2
+  },
+  {
+   "a": 1.49,
+   "b": 3.6,
+   "y": 665,
+   "txt": "CHOCARON CON MINAS",
+   "tam": 64,
+   "fondo": "amarillo",
+   "color": "tinta",
+   "rot": 1.5
+  },
+  {
+   "a": 3.6,
+   "b": 5.87,
+   "y": 400,
+   "txt": "EE.UU. RESPONDE:",
+   "tam": 80,
+   "fondo": "blanco",
+   "color": "tinta",
+   "rot": -2
+  },
+  {
+   "a": 4.98,
+   "b": 5.87,
+   "y": 530,
+   "txt": "ES MENTIRA",
+   "tam": 138,
+   "fondo": "rojo",
+   "color": "blanco",
+   "rot": -2
+  },
+  {
+   "a": 5.95,
+   "b": 8.9,
+   "y": 300,
+   "txt": "ESTRECHO DE ORMUZ",
+   "tam": 66,
+   "fondo": "blanco",
+   "color": "tinta",
+   "rot": 0
+  },
+  {
+   "a": 11.6,
+   "b": 14.25,
+   "y": 420,
+   "txt": "VERSIÓN DE IRÁN:",
+   "tam": 76,
+   "fondo": "blanco",
+   "color": "tinta",
+   "rot": -2
+  },
+  {
+   "a": 12.04,
+   "b": 14.25,
+   "y": 545,
+   "txt": "SIN CONFIRMAR",
+   "tam": 112,
+   "fondo": "rojo",
+   "color": "blanco",
+   "rot": -2
+  },
+  {
+   "a": 15.99,
+   "b": 17.49,
+   "y": 470,
+   "txt": "¿SUBE EL PETRÓLEO?",
+   "tam": 84,
+   "fondo": "amarillo",
+   "color": "tinta",
+   "rot": -2
+  }
+ ],
+ "cifras": [
+  {
+   "a": 9.0,
+   "b": 10.93,
+   "n": "1 de 5",
+   "txt": "BARRILES DEL MUNDO",
+   "sub": "pasaba por ahí antes de la guerra",
+   "fuente": "Aproximado. Datos: EIA"
+  }
+ ],
+ "golpes": [
+  4.98,
+  9.0,
+  12.04
+ ],
+ "mapa": {
+  "base": "mundo",
+  "centro": [
+   56.0,
+   26.4
+  ],
+  "escala": 105,
+  "resalta": [
+   "Iran"
+  ],
+  "lugares": [
+   [
+    55.4,
+    28.7,
+    "IRÁN"
+   ],
+   [
+    57.0,
+    23.2,
+    "OMÁN"
+   ],
+   [
+    54.2,
+    23.9,
+    "EMIRATOS"
+   ]
+  ],
+  "punto": [
+   56.5,
+   26.5
+  ]
+ },
+ "cierre": {
+  "a": 17.49,
+  "fuentes": "Al Jazeera, DPA, ANI, HNGN"
+ }
+}
