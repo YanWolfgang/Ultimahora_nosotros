@@ -1,0 +1,60 @@
+{
+ "fecha": "20261225",
+ "dia": "viernes",
+ "bloques_hoy": [
+  "A"
+ ],
+ "archivos_usados": [],
+ "A": {
+  "menu_enviado": "08:05",
+  "opciones": {
+   "1": {
+    "tema": "Entra tregua navideña Rusia-Ucrania; Europa pide extenderla hasta el 8 de enero",
+    "fuentes": [
+     "https://www.swissinfo.ch/spa/temas-del-d%c3%ada-de-efe-internacional-del-jueves-24-de-diciembre/92590860",
+     "https://www.jornada.com.mx/noticia/2026/12/24/mundo/lideres-europeos-piden-una-tregua-continua-entre-rusia-y-ucrania-hasta-el-8-de-enero"
+    ],
+    "estrella": true
+   },
+   "2": {
+    "tema": "Récord de empleo: México llega a 61 millones de ocupados en noviembre",
+    "fuentes": [
+     "https://www.jornada.com.mx/noticia/2026/12/24/sociedad/poblacion-ocupada-en-mexico-alcanza-61-millones-en-noviembre-de-2026-impulsada-por-el-empleo-femenino"
+    ],
+    "estrella": true
+   },
+   "3": {
+    "tema": "Mueren dos trabajadores mexicanos por derrumbe de bodega cerca de Laredo, Texas",
+    "fuentes": [
+     "https://www.jornada.com.mx/noticia/2026/12/24/politica/dos-trabajadores-mexicanos-murieron-y-otros-tres-mas-resultaron-con-lesiones-tras-derrumbe-de-bodega-en-texas"
+    ],
+    "estrella": false
+   },
+   "4": {
+    "tema": "NL: diputados de Morena piden a FGR judicializar caso de Samuel García",
+    "fuentes": [
+     "https://www.jornada.com.mx/noticia/2026/12/24/politica/diputados-de-morena-exigen-a-fgr-judicializar-casos-de-taddei-samuel-garcia-y-ruben-rocha-por-corrupcion"
+    ],
+    "estrella": false
+   },
+   "5": {
+    "tema": "Tribunal de Países Bajos prohíbe la venta de los lentes inteligentes de Meta",
+    "fuentes": [
+     "https://www.jornada.com.mx/noticia/2026/12/24/economia/tribunal-de-paises-bajos-prohibe-a-meta-la-venta-de-sus-lentes-inteligentes-de-lo-contrario-impondria-multa-de-hasta-10-mde"
+    ],
+    "estrella": false
+   },
+   "6": {
+    "tema": "Papa León XIV da su mensaje de Navidad y bendición Urbi et Orbi",
+    "fuentes": [
+     "https://www.swissinfo.ch/spa/jueves-24%2c-viernes-25%2c-s%c3%a1bado-26%2c-domingo-27-y-lunes-28-de-diciembre-de-2026-%2820%2e30-gmt%29/92591030"
+    ],
+    "estrella": false
+   }
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ }
+}
