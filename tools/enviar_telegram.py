@@ -2,13 +2,15 @@
 
 Dentro de la carpeta:
   01.jpg, 02.jpg ...   láminas en orden (álbum, máximo 10)
-  mensaje.txt          texto que va después del álbum (copy, copy corto, fuentes)
+  video.txt            enlace https de un MP4 (máximo 50 MB); se manda como video
+  mensaje.txt          texto que va después del álbum o del video (copy, copy corto, fuentes)
 Al terminar escribe ENVIADO.txt (o ERROR.txt) en la carpeta.
 """
 import os, sys, json, requests
 
 TOKEN, CHAT = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
 API = f"https://api.telegram.org/bot{TOKEN}"
+VIDEOS = ("https://d2ol7oe51mr4n9.cloudfront.net/", "https://static.metricool.com/")
 
 def partes(texto, n=4000):
     out = []
@@ -31,6 +33,16 @@ def enviar(carpeta):
     elif imgs:
         r = requests.post(f"{API}/sendPhoto", data={"chat_id": CHAT}, files={"photo": open(os.path.join(carpeta, imgs[0]), "rb")}, timeout=120)
         r.raise_for_status()
+    vid = os.path.join(carpeta, "video.txt")
+    if os.path.exists(vid):
+        url = open(vid, encoding="utf-8").read().strip()
+        if not url.startswith(VIDEOS):
+            raise ValueError("video.txt: enlace no permitido")
+        r = requests.get(url, timeout=120); r.raise_for_status()
+        if len(r.content) > 49_000_000:
+            raise ValueError("El video pesa más de 50 MB")
+        requests.post(f"{API}/sendVideo", data={"chat_id": CHAT, "width": 1080, "height": 1920, "supports_streaming": "true"},
+                      files={"video": ("video.mp4", r.content, "video/mp4")}, timeout=300).raise_for_status()
     msg = os.path.join(carpeta, "mensaje.txt")
     if os.path.exists(msg):
         for p in partes(open(msg, encoding="utf-8").read().strip()):
