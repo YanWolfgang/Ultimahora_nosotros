@@ -53,8 +53,12 @@
    }
   },
   "recordatorio": "08:58",
-  "eleccion": null,
-  "tareas_creadas": [],
-  "cerrado": false
+  "eleccion": "sin respuesta: ⭐ 1 + opción 3 (la 2 no se pudo verificar)",
+  "tareas_creadas": [
+   "1221846785980360",
+   "1221846878156346"
+  ],
+  "cerrado": true,
+  "cerrado_hora": "12:15"
  }
 }
