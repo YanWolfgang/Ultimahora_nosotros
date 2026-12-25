@@ -1,8 +1,0 @@
-buscar: airport departure board cancelled flights
-buscar: aircraft deicing snow airport
-buscar: LaGuardia airport snow
-buscar: JFK airport snow airplane
-buscar: nor'easter satellite NOAA
-buscar: passengers waiting airport terminal United States
-buscar: New York City snowstorm Times Square
-buscar: Manhattan heavy rain umbrella street

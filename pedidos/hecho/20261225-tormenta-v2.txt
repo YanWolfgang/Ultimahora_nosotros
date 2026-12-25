@@ -1,8 +1,0 @@
-buscar: airport snow
-buscar: aircraft deicing
-buscar: LaGuardia Airport
-buscar: JFK airport terminal
-buscar: nor'easter satellite
-buscar: flight information display cancelled
-buscar: New York City snow storm
-buscar: Newark airport snow
