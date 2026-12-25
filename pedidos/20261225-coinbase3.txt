@@ -1,0 +1,4 @@
+File:Coinbase.svg
+buscar: Coinbase logo
+buscar: USD Coin
+buscar: Coinbase Global
