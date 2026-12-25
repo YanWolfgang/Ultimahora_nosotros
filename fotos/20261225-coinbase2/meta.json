@@ -1,0 +1,54 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Ethereum_coin.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ethereum_coin.webp",
+    "autor": "Wikideas1",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "descripcion": "Ethereum coin",
+    "origen": "File:Ethereum coin.webp",
+    "archivo": "01.jpg",
+    "ancho": 2160,
+    "alto": 2157,
+    "credito": "Foto: Wikideas1 / CC0"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Ethereum_coin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ethereum_coin.jpg",
+    "autor": "Wikideas1",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "descripcion": "Ethereum Coin",
+    "origen": "File:Ethereum coin.jpg",
+    "archivo": "02.jpg",
+    "ancho": 565,
+    "alto": 561,
+    "credito": "Foto: Wikideas1 / CC0"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ethereum_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ethereum_Logo.png",
+    "autor": "Blockchain",
+    "licencia": "Public domain",
+    "licencia_url": "",
+    "descripcion": "Ethereum Logo",
+    "origen": "File:Ethereum Logo.png",
+    "archivo": "03.jpg",
+    "ancho": 2160,
+    "alto": 2160,
+    "credito": "Foto: Blockchain / Public domain"
+  },
+  {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Close-up_of_a_physical_Ethereum_coin_%2851002904687%29.jpg/3840px-Close-up_of_a_physical_Ethereum_coin_%2851002904687%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_physical_Ethereum_coin_(51002904687).jpg",
+    "autor": "Ivan Radic",
+    "licencia": "CC BY 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+    "descripcion": "Close-up of a physical Ethereum coin on a bunch of FIAT coins. Crypto currency taking over the world",
+    "origen": "File:Close-up of a physical Ethereum coin (51002904687).jpg",
+    "archivo": "04.jpg",
+    "ancho": 2160,
+    "alto": 1437,
+    "credito": "Foto: Ivan Radic / CC BY 2.0"
+  }
+]
