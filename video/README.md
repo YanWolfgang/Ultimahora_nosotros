@@ -1,10 +1,17 @@
 # Última en 30
 
-Plantilla de video vertical de NOSOTROS (20 a 30 s). Cada nota es un `nota.json`; el diseño no se toca.
+Plantilla de video vertical de NOSOTROS. Cada nota es un `nota.json`; el diseño no se toca.
+
+## Duración (regla de Ian, 25-dic-2026)
+
+- 20 a 25 s: un solo dato o hecho simple (unas 55 a 65 palabras).
+- 35 a 45 s: hay conflicto, dos versiones o hace falta contexto (unas 95 a 120 palabras).
+- Más de 1 minuto: solo los NR a fondo, no esta plantilla.
+- Siempre: el hecho más fuerte en los primeros 3 segundos, sin saludo.
 
 ## Pasos
 
-1. Cerrar y verificar el guion (unas 55 palabras) ANTES de generar la voz.
+1. Cerrar y verificar el guion (largo según la regla de duración) ANTES de generar la voz.
 2. Generar la voz en ElevenLabs: voz «Ian Professional clone», modelo `eleven_multilingual_v2`, **una sola toma**. Flash no: suena robótica.
 3. Copiar los tiempos de cada palabra a `palabras` («segundo palabra|segundo palabra…»).
 4. Elegir clips de Wikimedia Commons, solo dominio público, CC0, CC BY o CC BY-SA. Revisar su descripción: no usar un clip de otro hecho de forma que parezca el de la nota.
