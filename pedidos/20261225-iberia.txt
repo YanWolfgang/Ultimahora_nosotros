@@ -1,0 +1,4 @@
+buscar: Iberia Airbus A350 aircraft
+buscar: Iberia check-in counters Madrid Barajas Terminal 4
+buscar: baggage claim carousel Madrid Barajas airport
+buscar: Iberia Airbus A321neo
