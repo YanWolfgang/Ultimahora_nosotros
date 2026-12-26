@@ -1,3 +1,0 @@
-buscar: Porvoo
-buscar: Helsinki harbour winter
-buscar: Antonov An-124
