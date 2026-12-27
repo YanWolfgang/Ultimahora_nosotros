@@ -1,0 +1,3 @@
+buscar: Secretaria de Relaciones Exteriores Mexico building
+buscar: Torre Relaciones Exteriores Plaza Juarez
+buscar: Palacio Nacional Mexico flag Zocalo
