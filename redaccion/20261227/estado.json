@@ -1,0 +1,26 @@
+{
+ "fecha": "20261227",
+ "dia": "domingo",
+ "bloques_hoy": ["C"],
+ "archivos_usados": [],
+ "C": {
+  "menu_enviado": "12:00",
+  "opciones": {
+   "L1": {"tema": "EU manda ~20 aviones cisterna a Florida; Cuba refuerza defensa", "fuentes": ["https://www.milenio.com/internacional/estados-unidos-despliega-aviones-cisterna-florida-tension-cuba", "https://www.infobae.com/america/agencias/2026/12/27/eeuu-envia-a-florida-una-veintena-de-aviones-cisterna-en-plena-tension-por-cuba/", "https://larepublica.pe/mundo/2026/12/27/estados-unidos-despliega-22-aviones-cisterna-en-florida-en-medio-de-las-tensiones-por-una-posible-intervencion-en-cuba-2198799"], "estrella": true},
+   "L2": {"tema": "Sube IEPS a gasolina, refrescos y cigarros desde enero", "fuentes": ["https://expansion.mx/economia/2026/12/22/hacienda-subira-ieps-gasolinas-refrescos-2027", "https://www.nmas.com.mx/economia/hacienda-eleva-ieps-2027-cuanto-costara-gasolina-tras-actualizacion-impuesto/"], "estrella": false},
+   "L3": {"tema": "Samuel García recibe expediente ASF; tribunal revés a amparo", "fuentes": ["https://www.jornada.com.mx/2026/12/27/politica/005n2pol?partner=rss", "https://www.jornada.com.mx/noticia/2026/12/24/politica/da-tribunal-de-nl-reves-a-amparo-a-samuel-garcia", "https://www.debate.com.mx/politica/samuel-garcia-recibe-expediente-de-la-asf-y-responde-con-mapa-de-inconsistencias-para-rechazar-desvios-20261226-0154.html"], "estrella": true},
+   "L4": {"tema": "Israel abate al jefe militar de Hizbulá; escalada en Líbano", "fuentes": ["https://www.infobae.com/america/agencias/2026/12/27/temas-del-dia-de-internacional-del-domingo-27-de-diciembre-1200-gmt/"], "estrella": true},
+   "L5": {"tema": "Monterrey cierra el año con heladas de hasta -5 C", "fuentes": ["https://abcnoticias.mx/local/2026/12/26/clima-en-nuevo-leon-hoy-sabado-26-de-diciembre-hasta-5-c-299544.html", "https://www.info7.mx/nuevoleon/asi-estara-el-clima-en-monterrey-durante-los-ultimos-dias-de-2026/6635681864"], "estrella": true},
+   "L6": {"tema": "Protestas pro Netanyahu: 30 policías heridos, 100 detenidos", "fuentes": ["https://www.infobae.com/america/agencias/2026/12/27/temas-del-dia-de-internacional-del-domingo-27-de-diciembre-1200-gmt/"], "estrella": false},
+   "L7": {"tema": "Kremlin: sin fecha para negociar con Ucrania antes de 2027", "fuentes": ["https://www.conclusion.com.ar/internacionales/rusia-posterga-un-acuerdo-al-afirmar-que-no-hay-fecha-para-negociar-con-ucrania-antes-de-2027/12/2026/"], "estrella": false},
+   "L8": {"tema": "Serbia elige presidente", "fuentes": ["https://www.infobae.com/america/agencias/2026/12/27/temas-del-dia-de-internacional-del-domingo-27-de-diciembre-1200-gmt/"], "estrella": false},
+   "N1": {"tema": "Puede Trump atacar Cuba sin el Congreso", "fuentes": ["https://www.infobae.com/america/agencias/2026/12/27/temas-del-dia-de-internacional-del-domingo-27-de-diciembre-1200-gmt/", "https://www.milenio.com/internacional/estados-unidos-despliega-aviones-cisterna-florida-tension-cuba"], "estrella": false},
+   "N2": {"tema": "Lo que sube en 2027: gasolina, refrescos, cigarros y salario mínimo", "fuentes": ["https://expansion.mx/economia/2026/12/22/hacienda-subira-ieps-gasolinas-refrescos-2027", "https://www.nmas.com.mx/economia/hacienda-eleva-ieps-2027-cuanto-costara-gasolina-tras-actualizacion-impuesto/", "https://www.bloomberglinea.com/latinoamerica/mexico/ieps-2027-en-mexico-cuales-seran-las-cuotas-sobre-la-gasolina-refrescos-y-cigarros-desde-enero-segun-el-dof/?outputType=amp"], "estrella": true},
+   "N3": {"tema": "Los 10 acontecimientos que marcaron a México en 2026", "fuentes": ["https://www.infobae.com/mexico/2026/12/27/de-la-caida-de-el-mencho-a-la-crisis-del-ine-los-10-acontecimientos-que-marcaron-a-mexico-en-2026/"], "estrella": false}
+  },
+  "recordatorio": null,
+  "eleccion": null,
+  "tareas_creadas": [],
+  "cerrado": false
+ }
+}
