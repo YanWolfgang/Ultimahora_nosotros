@@ -1,0 +1,3 @@
+buscar: container terminal
+buscar: Malecón Habana
+buscar: Havana blackout
