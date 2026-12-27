@@ -1,0 +1,3 @@
+buscar: Malecón de Veracruz
+buscar: Puerto de Veracruz
+buscar: Coatzacoalcos malecon
