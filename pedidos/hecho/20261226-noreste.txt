@@ -1,5 +1,0 @@
-buscar: LaGuardia Airport terminal B departures
-buscar: John F. Kennedy International Airport departures board
-buscar: JetBlue Airbus JFK
-buscar: nor'easter New York City storm
-buscar: Boston Logan International Airport snow
