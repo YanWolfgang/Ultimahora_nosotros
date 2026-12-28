@@ -1,4 +1,0 @@
-buscar: United Nations Security Council chamber
-buscar: UN Security Council meeting room New York
-buscar: Havana harbour Habana Vieja port
-buscar: United Nations Headquarters New York flags
