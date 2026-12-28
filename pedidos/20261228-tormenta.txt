@@ -1,0 +1,4 @@
+buscar: departure board cancelled flights
+buscar: LaGuardia Airport Terminal B
+buscar: JFK airport airplane snow
+buscar: nor easter storm New York
