@@ -1,3 +1,0 @@
-buscar: LaGuardia Airport Terminal B exterior
-buscar: John F. Kennedy International Airport Terminal 4
-buscar: Manhattan skyline rain storm clouds
