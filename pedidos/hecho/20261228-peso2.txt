@@ -1,5 +1,0 @@
-buscar: Mexican pesos
-buscar: banknotes Mexico 500 pesos
-buscar: Bank of Mexico Mexico City
-buscar: US dollar bills
-buscar: New York Stock Exchange
