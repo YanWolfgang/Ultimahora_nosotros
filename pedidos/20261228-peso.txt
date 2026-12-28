@@ -1,0 +1,4 @@
+buscar: Mexican peso banknotes
+buscar: billetes pesos mexicanos dólares
+buscar: Banco de México edificio
+buscar: Havana harbor bay
