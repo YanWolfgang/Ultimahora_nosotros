@@ -1,0 +1,3 @@
+buscar: Palacio Nacional México Zócalo
+buscar: Zócalo bandera México
+buscar: Ángel de la Independencia México
