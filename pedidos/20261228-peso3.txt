@@ -1,0 +1,3 @@
+buscar: Bolsa Mexicana de Valores
+buscar: Banco de México
+buscar: monedas pesos
