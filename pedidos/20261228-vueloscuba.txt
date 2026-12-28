@@ -1,0 +1,5 @@
+buscar: José Martí International Airport Havana
+buscar: Havana airport terminal 3
+buscar: American Airlines Havana airport
+buscar: Departure board cancelled flights
+buscar: Havana airport aircraft apron
