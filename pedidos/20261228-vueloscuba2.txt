@@ -1,0 +1,4 @@
+buscar: Jose Marti airport
+buscar: Aeropuerto José Martí
+buscar: Havana airport
+buscar: American Airlines Boeing 737 MIA
