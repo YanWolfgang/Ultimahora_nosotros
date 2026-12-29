@@ -1,0 +1,4 @@
+buscar: United States Embassy Havana
+buscar: José Martí International Airport Havana terminal
+buscar: Malecon Havana
+buscar: Havana Capitolio street
