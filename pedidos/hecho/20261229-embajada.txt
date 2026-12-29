@@ -1,5 +1,0 @@
-buscar: United States Embassy Havana
-buscar: Embassy of the United States Havana Malecon
-buscar: Bruno Rodríguez Parrilla
-buscar: Havana Malecon
-buscar: José Martí International Airport Havana
