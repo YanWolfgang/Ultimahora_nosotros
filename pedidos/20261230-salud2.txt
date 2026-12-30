@@ -1,0 +1,5 @@
+buscar: IMSS
+buscar: ISSSTE
+buscar: Centro Médico Nacional Siglo XXI
+buscar: hospital Mexico City
+buscar: ambulancia México
