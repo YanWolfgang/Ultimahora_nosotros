@@ -1,5 +1,0 @@
-buscar: IMSS hospital urgencias Mexico
-buscar: Hospital General ISSSTE
-buscar: IMSS-Bienestar hospital
-buscar: Instituto Mexicano del Seguro Social edificio
-buscar: ambulancia IMSS
