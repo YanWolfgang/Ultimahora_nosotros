@@ -1,0 +1,5 @@
+buscar: Antonio Maceo Airport Santiago de Cuba
+buscar: Santiago de Cuba aerial
+buscar: American Airlines Boeing 737 Havana
+buscar: Air traffic control tower radar
+buscar: Guantanamo Bay aerial
