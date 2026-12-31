@@ -1,0 +1,5 @@
+buscar: Plaza de la Revolución Havana
+buscar: Ministry of the Interior Havana Che Guevara
+buscar: Capitolio Havana night
+buscar: Fortaleza San Carlos de la Cabaña
+buscar: Malecón Havana
