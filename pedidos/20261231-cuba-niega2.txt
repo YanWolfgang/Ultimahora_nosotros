@@ -1,0 +1,4 @@
+buscar: Miguel Díaz-Canel
+buscar: Plaza de la Revolución Havana
+buscar: Havana Malecon
+buscar: Capitolio La Habana
