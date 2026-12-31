@@ -1,0 +1,4 @@
+buscar: CIA headquarters Langley
+buscar: Original Headquarters Building CIA
+buscar: Havana harbour aerial
+buscar: Straits of Florida satellite
