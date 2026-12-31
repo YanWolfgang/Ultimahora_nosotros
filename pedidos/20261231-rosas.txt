@@ -1,0 +1,4 @@
+buscar: Rose Parade float Pasadena
+buscar: Rose Parade Colorado Boulevard
+buscar: Tournament House Pasadena Wrigley Mansion
+buscar: Rose Bowl stadium Pasadena aerial
