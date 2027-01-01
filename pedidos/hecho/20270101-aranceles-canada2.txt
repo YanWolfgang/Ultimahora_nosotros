@@ -1,4 +1,0 @@
-buscar: Ambassador Bridge
-buscar: car carrier truck highway
-buscar: automobile assembly line Ontario
-buscar: Windsor Assembly Plant
