@@ -1,0 +1,6 @@
+buscar: IMSS hospital Mexico
+buscar: Centro Médico Nacional Siglo XXI
+buscar: ISSSTE hospital
+buscar: Hospital urgencias México
+buscar: IMSS-Bienestar
+buscar: Centro Médico Nacional La Raza
