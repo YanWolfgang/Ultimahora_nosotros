@@ -1,4 +1,0 @@
-buscar: Pemex gas station
-buscar: gasolinera Pemex
-buscar: fuel pump nozzle
-buscar: Pemex diesel pump
