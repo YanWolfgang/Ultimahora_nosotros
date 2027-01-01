@@ -1,0 +1,5 @@
+buscar: fireworks Mexico City
+buscar: Angel de la Independencia noche
+buscar: fuegos artificiales Zocalo
+buscar: New Year fireworks
+buscar: fireworks night
